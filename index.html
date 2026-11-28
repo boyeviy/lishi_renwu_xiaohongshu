@@ -263,7 +263,7 @@ html.js-on #open-note{display:none}
 .alt-row .at p{font-size:12.5px;color:var(--ink2);line-height:1.7;margin:3px 0 0}
 .disclaimer{text-align:center;font-size:12px;color:var(--ink2);margin-top:24px;line-height:1.8}
 
-/* ---------- 生辰小笺 / 相学自测 ---------- */
+/* ---------- 你的小档案 / 性格小测 ---------- */
 .birth-block{margin-top:18px;border:1px solid var(--line2);background:rgba(250,246,234,.55);padding:16px 16px 12px}
 .birth-block h3{font-family:"Noto Serif SC",serif;font-size:15px;margin:0 0 4px;letter-spacing:.16em;display:flex;align-items:center;gap:9px}
 .birth-block .b-note{font-size:12px;color:var(--ink2);line-height:1.8;margin:0 0 12px}
@@ -319,31 +319,9 @@ html.js-on #open-note{display:none}
   #unroll .u-panel,#unroll .u-seal{transition:none}
   .dots i{animation:none}
 }
-
-body.gated .wrap{display:none!important}
-#view-gate{max-width:640px;margin:0 auto;padding:24px 16px 52px}
-.gate-sheet{padding:28px 22px;text-align:center}
-.gate-title{font-family:"Noto Serif SC","Songti SC",serif;font-size:28px;line-height:1.3;margin:10px 0 6px}
-.gate-sub{color:var(--ink2);margin:6px 0}
-#code-input{width:100%;max-width:340px;display:block;margin:18px auto 12px;padding:12px 14px;font-size:18px;letter-spacing:.08em;text-align:center;border:1px solid var(--line2);border-radius:8px;background:#fffdf6;color:var(--ink)}
-#code-input:focus{outline:2px solid var(--red);outline-offset:1px}
-.gate-error{color:var(--red);font-weight:700;margin:12px 0 0}
 </style>
 </head>
-<body class="gated">
-<section id="view-gate">
-  <div class="sheet gate-sheet">
-    <p class="addr">时 空 来 信 · 口 令 入 卷</p>
-    <h1 class="gate-title">你像哪位历史人物？</h1>
-    <p class="gate-sub">请输入购买后收到的口令码，一个口令码只能测一次。</p>
-    <label for="code-input" style="position:absolute;left:-9999px">口令码</label>
-    <input id="code-input" type="text" placeholder="例如 LS-AB12-CD34" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="13"/>
-    <button class="btn red" id="btn-code" type="button">开始测试</button>
-    <p id="code-error" class="gate-error hidden" role="alert"></p>
-    <p class="fine">口令码不区分大小写，可带横线也可不带。测完关闭页面后，需用新的口令码再测。请在浏览器（Safari / Chrome）中打开本页，微信、QQ 文件预览里无法核验口令码。</p>
-  </div>
-</section>
-
+<body>
 <div class="wrap">
   <div class="topbar">
     <div class="brand">史册 · <b>时空来信</b></div>
@@ -363,23 +341,23 @@ body.gated .wrap{display:none!important}
           <p class="body">凡事总先顾全别人，习惯性把自己的需求往后排；面对冲突，第一反应是退一步，哪怕心里并不甘愿。日积月累，这种让步成了本能，悄然改变了你前行的方向。</p>
           <p class="body">而在千百年前，也有一位古人，带着同样的脾气与犹豫，在一次次取舍中走完了自己的一生。这封信，就是为你寻他而来——<strong>五十道题库里随机抽出的十二道生活小题</strong>（每次抽到的都不一样），翻开史册，测出那位「另一个时空的你」：是提笔纵酒的李白，是隐忍负重的韩信，还是铁腕改命的武则天？</p>
           <p class="body dim-note">答信之前提醒一句：别选「应该选的」，选你下意识真的会做的。熬夜、点外卖、群聊潜水……答案就藏在这些小事里。</p>
-          <!-- 生辰小笺：可选填，只作结果页命盘参考，不影响 12 题计分 -->
+          <!-- 你的小档案：可选填，只作结果页人生轨迹图参考，不影响 12 题计分 -->
           <div class="birth-block" id="birth-block">
-            <h3><span class="sq">笺</span> 生辰小笺 · 可选填</h3>
-            <p class="b-note">填上出生年月日（可再加时辰、性别），结果页会多一栏「命盘小注」：西洋星座、中国属相、出生年五行，并按标准算法附一页轻量紫微命盘作对照参考。<strong>不填也能正常测</strong>；出生信息只在本页当场计算，不上传、不保存。仅供娱乐参考，非专业命理诊断。</p>
+            <h3><span class="sq">笺</span> 你的小档案 · 可选填</h3>
+            <p class="b-note">填上出生年月日（可再加出生时段、性别），结果页会多一栏「人生轨迹图小注」：性格标签，并按标准算法附一页轻量人生轨迹图作对照参考。<strong>不填也能正常测</strong>；出生信息只在本页当场计算，不上传、不保存。仅供娱乐参考，非专业诊断。</p>
             <div class="b-row">
               <div class="b-field"><label for="bd-year">出生年（阳历）</label><select id="bd-year"><option value="">不填</option><option value="2010">2010 年</option><option value="2009">2009 年</option><option value="2008">2008 年</option><option value="2007">2007 年</option><option value="2006">2006 年</option><option value="2005">2005 年</option><option value="2004">2004 年</option><option value="2003">2003 年</option><option value="2002">2002 年</option><option value="2001">2001 年</option><option value="2000">2000 年</option><option value="1999">1999 年</option><option value="1998">1998 年</option><option value="1997">1997 年</option><option value="1996">1996 年</option><option value="1995">1995 年</option><option value="1994">1994 年</option><option value="1993">1993 年</option><option value="1992">1992 年</option><option value="1991">1991 年</option><option value="1990">1990 年</option><option value="1989">1989 年</option><option value="1988">1988 年</option><option value="1987">1987 年</option><option value="1986">1986 年</option><option value="1985">1985 年</option><option value="1984">1984 年</option><option value="1983">1983 年</option><option value="1982">1982 年</option><option value="1981">1981 年</option><option value="1980">1980 年</option><option value="1979">1979 年</option><option value="1978">1978 年</option><option value="1977">1977 年</option><option value="1976">1976 年</option><option value="1975">1975 年</option><option value="1974">1974 年</option><option value="1973">1973 年</option><option value="1972">1972 年</option><option value="1971">1971 年</option><option value="1970">1970 年</option><option value="1969">1969 年</option><option value="1968">1968 年</option><option value="1967">1967 年</option><option value="1966">1966 年</option><option value="1965">1965 年</option><option value="1964">1964 年</option><option value="1963">1963 年</option><option value="1962">1962 年</option><option value="1961">1961 年</option><option value="1960">1960 年</option><option value="1959">1959 年</option><option value="1958">1958 年</option><option value="1957">1957 年</option><option value="1956">1956 年</option><option value="1955">1955 年</option><option value="1954">1954 年</option><option value="1953">1953 年</option><option value="1952">1952 年</option><option value="1951">1951 年</option><option value="1950">1950 年</option><option value="1949">1949 年</option><option value="1948">1948 年</option><option value="1947">1947 年</option><option value="1946">1946 年</option><option value="1945">1945 年</option><option value="1944">1944 年</option><option value="1943">1943 年</option><option value="1942">1942 年</option><option value="1941">1941 年</option><option value="1940">1940 年</option></select></div>
               <div class="b-field"><label for="bd-month">月</label><select id="bd-month"><option value="">不填</option><option value="1">1 月</option><option value="2">2 月</option><option value="3">3 月</option><option value="4">4 月</option><option value="5">5 月</option><option value="6">6 月</option><option value="7">7 月</option><option value="8">8 月</option><option value="9">9 月</option><option value="10">10 月</option><option value="11">11 月</option><option value="12">12 月</option></select></div>
               <div class="b-field"><label for="bd-day">日</label><select id="bd-day"><option value="">不填</option><option value="1">1 日</option><option value="2">2 日</option><option value="3">3 日</option><option value="4">4 日</option><option value="5">5 日</option><option value="6">6 日</option><option value="7">7 日</option><option value="8">8 日</option><option value="9">9 日</option><option value="10">10 日</option><option value="11">11 日</option><option value="12">12 日</option><option value="13">13 日</option><option value="14">14 日</option><option value="15">15 日</option><option value="16">16 日</option><option value="17">17 日</option><option value="18">18 日</option><option value="19">19 日</option><option value="20">20 日</option><option value="21">21 日</option><option value="22">22 日</option><option value="23">23 日</option><option value="24">24 日</option><option value="25">25 日</option><option value="26">26 日</option><option value="27">27 日</option><option value="28">28 日</option><option value="29">29 日</option><option value="30">30 日</option><option value="31">31 日</option></select></div>
             </div>
             <div class="b-row">
-              <div class="b-field"><label for="bd-hour">出生时辰（排紫微用）</label><select id="bd-hour"><option value="">不填</option><option value="0">子时（23:00–00:59）</option><option value="1">丑时（01:00–02:59）</option><option value="2">寅时（03:00–04:59）</option><option value="3">卯时（05:00–06:59）</option><option value="4">辰时（07:00–08:59）</option><option value="5">巳时（09:00–10:59）</option><option value="6">午时（11:00–12:59）</option><option value="7">未时（13:00–14:59）</option><option value="8">申时（15:00–16:59）</option><option value="9">酉时（17:00–18:59）</option><option value="10">戌时（19:00–20:59）</option><option value="11">亥时（21:00–22:59）</option></select></div>
-              <div class="b-field"><label for="bd-sex">性别（排紫微用）</label><select id="bd-sex"><option value="">不填</option><option value="M">男</option><option value="F">女</option></select></div>
+              <div class="b-field"><label for="bd-hour">出生时段（算人生轨迹图用）</label><select id="bd-hour"><option value="">不填</option><option value="0">子时（23:00–00:59）</option><option value="1">丑时（01:00–02:59）</option><option value="2">寅时（03:00–04:59）</option><option value="3">卯时（05:00–06:59）</option><option value="4">辰时（07:00–08:59）</option><option value="5">巳时（09:00–10:59）</option><option value="6">午时（11:00–12:59）</option><option value="7">未时（13:00–14:59）</option><option value="8">申时（15:00–16:59）</option><option value="9">酉时（17:00–18:59）</option><option value="10">戌时（19:00–20:59）</option><option value="11">亥时（21:00–22:59）</option></select></div>
+              <div class="b-field"><label for="bd-sex">性别（算人生轨迹图用）</label><select id="bd-sex"><option value="">不填</option><option value="M">男</option><option value="F">女</option></select></div>
             </div>
-            <div class="b-live" id="bd-live">尚未填写生辰——填好年月日，这里会先算出你的星座、属相与五行。</div>
-            <label class="xiang-toggle"><input type="checkbox" id="tg-palm"/><span class="xt">加测：手相自测（3 题）<small>看拇指、指长与掌肉，答完结果页出「相学小注」与详解；不选不影响主测。</small></span></label>
+            <div class="b-live" id="bd-live">尚未填写你的小档案——填好年月日，这里会先算出你的性格标签。</div>
+            <label class="xiang-toggle"><input type="checkbox" id="tg-palm"/><span class="xt">加测：手型性格小测（3 题）<small>看拇指、指长与掌肉，答完结果页出「性格小测」与详解；不选不影响主测。</small></span></label>
             <div class="xiang-qs hidden" id="qs-palm"></div>
-            <label class="xiang-toggle"><input type="checkbox" id="tg-face"/><span class="xt">加测：面相自测（3 题）<small>看额头、鼻梁与眉距皮肤，答完结果页出「相学小注」与详解；不选不影响主测。相由心生，相可变，仅供娱乐参考，请不要主动给别人看相。</small></span></label>
+            <label class="xiang-toggle"><input type="checkbox" id="tg-face"/><span class="xt">加测：脸型性格小测（3 题）<small>看额头、鼻梁与眉距皮肤，答完结果页出「性格小测」与详解；不选不影响主测。相由心生，相可变，仅供娱乐参考，请不要主动给别人测。</small></span></label>
             <div class="xiang-qs hidden" id="qs-face"></div>
           </div>
           <div class="letter-foot">
@@ -456,131 +434,6 @@ body.gated .wrap{display:none!important}
 </div>
 
 <div id="unroll" class="hidden"><div class="u-panel u-l"></div><div class="u-panel u-r"></div><div class="u-seal seal">翻<br/>卷</div></div>
-
-<script>
-/* ============ 口令码门禁（GitHub Pages 静态版） ============
-   页面里只存口令码的 SHA-256 哈希，不存明文口令码。
-   核验通过后把该哈希记进本机 localStorage，同一台手机/浏览器上
-   同一个口令码第二次输入会提示已用过。 */
-(function(){
-  var CODE_HASHES = [
-  'e624e7827bf1500d6295e9d0b5c6967cd5d1f1938c4f1afc4b8f9d67169fe3b7', 'a28d483ef3a3f817f93db3d1d700f06acb4d159b28f4878f7948021f16d86dc0', '3c05a9b32467a9193eaabb9f40f52faa4037f85e12413fea68c19997160672ac', 'ae05ee40561d154b0d9f4dc359b6f2c605e61633e16a833af8743ca765c5311e',
-  '5b20e3aeb6e9d56d8c80c2f8c98dc1a5b0b8f0b9119793e18bc8b228a00dc9d4', 'fda3bc35e5b87aa5ad1b82e57d0c941a7bfb95b730551db34bbec437138c4053', 'c5c01b8e22fd4ce5c52e7b3900fd977dfce141ac37218a69c0b2b08678366697', 'e529d4dada118c237669b07727524a17a4b683af6883f1994c4cfa5ba06c514b',
-  '61d6795922056f6d42fc48141dd7e6ac7bf37c71aa39504765ee27f7ce7fb815', '8cffd1064b28dc1fb5d749ac8c5b5f9485581d942030b06e83d8712a16fb81ac', '72441536b80bc311d859afc0e3705ea3fe72f9953ce1099408d9e6ab276c7a33', '6a6f950d61a9f950beb0c5f48c8f066b85c7c412ec3f83902c798e7b45320823',
-  'c0ce2be5f24035314a8b96c4cd13f3b678a39bb6c8e2a63370efe79959cd6b30', '41859f856737e6ecb71adcb5dac29c240bebfa75715ffed1b3b0523f62f55c5c', 'b75e41845a6ffa3d21e1bcb1881e6a6cbcead32ca526eb1740d07fce45026bc7', '602839cab584929c164c4b72a229e29f8ff3d07d7a4f639594a60dd28996053f',
-  'c644f2a5574b3d5de31a9e9fc955c9d17124b85fdb795bca057234e185820f32', '6c24c54aad434771789588ef6d2e621b1211ff0066b15abc0aac36a23ccb6822', '9c39d3f1997526445a2471d821b5f7ff2f515d1c9602aab2b5eb02da4af5738e', 'd30ed37537abed801661601b9f68a78a75c712f5089c3a5ed318c9d96ca57787',
-  '6df072b97abdebebb9dc52d22f84e68a42ebf5b02abca6175bf3d64727a17ad9', '3606f3261c691f1e88f6c8660a36f5de48de06bb85bfebf5ff2acbe306f22f26', '51d95eb0eacbbf46588a820868598455f9cf191427a351d82e75c9394c656e4e', '9dcfd2f9e3c2a4e70ee7040df12b1b43ec53903facbbd1bf3d960aa8f023b561',
-  '2d4923bb36c318b92e16fdaebd366e931738bf91a57137b62f77d769c8e03f20', '58cfed8968d6317d5c5ea8615962f979e6b7bc21f6d81bef7b9f9d37160f23c8', 'a3bf593b510b8895b308bcf28ddaf66b641c03d398ca08ceb91de2f28aef9385', '80d5c00cfc84027abf96e30347b692ec36a549b9f24bb8a3f513f7d3e3de8d52',
-  'cd0d328c4c384c6e021939018d261387c00732233362e9bb73641df1777cb2ba', 'a511eb12b0fc0833320ce75b155964796becdc715bb41fa8eb6f05fd61ff92c3', '668b2c330234b5ece4422f8d9631cf475224a6fe646b34b411db83a277ad2d76', 'c4971013b39fb1177c28d1bdf274eef4ea9ecdb82085a0106a4ca3ea9352810b',
-  '39a7dea9040796f4e416b946cd729e404fa8d592194e33a2c39eee100de24f72', '5e7e3d55053ebe61f7d2fb8f9088ad0002cb2ace0e17496e44b14da15e55b880', '8917cdce95d3be8ef32461e43e0ef3ae9d994acbe4a3cae85b23ae78f46fe16d', '90c52b476d340230a92e0d07c0d6da1b05de939d234a850f2d1b94e06666fb76',
-  'ca6c1049c25556a428e2a05ec560ce733fa3d8ac443f17de0d571e021d6dd278', '240cb42a81ba350a11cf6dd281cb9979bce95eb83a76d2f60f3f6144dbec6d82', '1fcd47512cfb6d41d9f65b1bc197e2108a1b598caef153c0a85c3378b91f49eb', '93dfbedf2e6378ecc480cd7e2fc23baeb7446711651f53a18967b8110ca6a4c5',
-  'e5f58914a22c9385947eb709e49f583159bebb9d4555318e3f5bcdba19bb6538', '76f3fa7616e4552d93e7ad2974471d64999139970ba2e5ed5f66201c83f981fb', 'aa0b7a01db13aeb1223d48bf234afe6ca11d146da74597b4be51275c75caa780', 'a4f083a580bfba4e644f1b96651a0af9d4ca1ff06f5a773a14ac4c0debed1cdc',
-  '17fb4e2d499be5a55e52705dd4bac779251dfb67628edc53ab301184ec6c7429', 'bfbfa79bb6dec1a5f229f12ea7b32ff04c05b08d8d36f8dc7099dd029b7eb7b2', '211ea6f28c098438f18521961dbb97d56b98416e11407c70e0fa6d288b87965a', '2a0b229b76a5c071fdb00fb3d836075c4dcc3328ae43b69883b4e404eff3cf36',
-  '52d1df0e1c27e2e597bf4c3e2f61f54e2244fba4bc982cc2fafe2f63a4906c64', '47ab9fbccdd317de9236333b0373d7bffdcf7daa03cba8257c2711ba257f7ca4', '0fe45b715248c5456cc4bbed3b81cc75054a68580d80401b2f25f3e674c701ed', '9e7cba7dfb7c6f5c49e27302ae4b63b3fc20ee11b44f46f048203ec179c5e10e',
-  '4b7f3fefb6daf38eab6dfff2351cb69d6a4f8c03a237b88232d2d22264bfd537', '38ad58fd405a9db33bfa5f48170b46ca83e1b14c24f89c2f979c467997ac991b', 'df2d0ad1928bff2c7e032250fbeb9fbf201298f05f9f1fbee2d078afaecc15b2', '11c77672eea7d429340afcb15616319ff97a64f04e6190a20b3c0d6fe0fa674b',
-  '3a0bfbcef31b89b9a2f925a95a6174367f8a26a5d34a04b703c893f139c2f084', '3f22737fc6f582e8657f55cba8b103e4187d91632b9b49ea3e4d32cf0cc48a1e', 'b26eea1f18deb79f912ba59eb864e67c3a813f6241e306f4cc2161680485e81f', '2abf9cd1aaff6130b4052b6ec9281e974873897480b413d5cb28e03fe9948f55',
-  '2e0e61b3e5d1117d92b4a6d74428910dd1f215e0bf815a82af7cfb33cba8a322', '12a643e055f14726742259825b9c968c6684a9ff1b524bf3ba392112f92cd2f2', '7994553f51fba9fe8f1dc9368a3da2950a6b5b32db6e4764cb2cc87adbd968b0', '13daa537666df59b0e96aabfe8d321840952e888c5bf68d981c13a6b9beb4fde',
-  '656bfd915a3ab79d61a458c905d0a8dea5a171a4f6b26cbcde12d9de1c30b255', '2cc0febb36d9846bd1575001a0a17f26ac23464d21b5a3481ff34f1813c55fb2', '939856620aab0400fc8fd94eedff8147797068e565e756fb4dfd5a965d4b8c59', '60dd3be13245bdfb0a664483c2daf2fb0620a1571b27855ac952a30cfc89561f',
-  '318a907f5fa6b7a853cd53076a610490d9cc7abbd132b68d9d2ddc9d87907971', '1e36a73209f1192a0da75d39a2336ad1a448c9e2a95ad809c9f60659b14268b8', '4c9f153c2fd2db605e650b0ea065ff19235b5899d939797c76f59fd9bd468836', '4c68c21d5ad7da8b089596126f736866cf5015ef25a809dfa585d6bd530ed672',
-  'a23898e52c6103f5b386e4688a4d9ff1ea66b19623b83755739d43e721b769a2', 'c3df48350a572b1abeaed53fb27aefafe8126f7f238d685cece28226ca4875d9', 'f8475173d9f85e9910c4dcad3b309ab5f465cdc642695fe66fc91805f5e46167', 'df56b2b3243b1d18a73dfa99a1c6af093cf714ff6cf7323f96b7e83cd1ec0f65',
-  'a4459a51799ded5fa8ad144cdeab75658ef78abef756c838c67f3605843f5431', 'c2d0bb1350a45d3f698d17904f34318ef6ef539bf585b80c36244a43a6b95548', '6161da41578d52830ca9ea2270b6bd2781d33e099e4d79056a2ace63fde54d64', '2a7ce16b1094b90dfa1d9ba92e77e396e812c7f496b59aca1ca22d0b3f505627',
-  '85a9f4b6c1a3f8549e1e81bb5b61eab2dd2de18efa128cc29653ef583dc7c0ea', 'bba2dbaa5b5b5699e22d824a69759cb073ffbe141a2692b31dabfa08145a10fe', '48f5b6112c0fae33685685d8192c097425aea6293e7b0bbd060e970a7351d494', '930af92fd172ac1fddf21de02a8aad16810fdb10a92dc6b2c7a145248f8b7853',
-  'ad6f018c4bb76b245fd1e8ccc40611a3ab0da1bfa93020c125bf47c39a2ee544', '94a3bb1910a9e929b1dea154c7aaa78d8551d29b4b715b74415293837596e226', 'a0dfd188d1425f6c2e4538c996a7d7470eb71998f2abf846b1d2dd818ae354dd', '472d2681c35238e8dc1d070beedb7a9fea38974821af71311dbbb397d258b88f',
-  '2547a1a892e476d05a3032a4ffce8d16a3c4be586ba40e9189f6649579af1b27', '924c0e310ce725bbf2015be5e9a43d8984fd7062d67d2af369db0491a4ec8086', '255f3681a4b87ad500bbcebdff06aa310d5c667be286478d454f12c2fd7586f5', '3bc1054d719d23d35be78d3d2b0a76df4092da97d7642a1ebfe37f9b8eb48962',
-  'a8ed720383fd70ca3cceaf03b4db6e81985b81605a51e5dfd81326815fd4dce7', '829c577df62df7fed75155fcf9e9c0e02062f57ac80533ae2a3129e8b6d47f50', '81b70b5ab03f5220941e3ebdaa64ec0e0a686abbf484f5d59ff5ba8aee5bb474', 'f2eb82480475b0f1816813ccafa125816a12cb6b5987a252f4213e591bfd779b',
-  'a8416d759ab80c77d31822073128e0d64888985d428bd61bc414d3d3ccb0c576', 'e51f24e0f23bcf4a581868ed5ab12ac7711e434cadbf77001f3a488aca1fb28b', 'cc1ec58504282e478d9d8c47057c3e4dc78440b6d4a9c27cd59562faf9216576', '33ba5262ff2d4a36411c8e0e58299acce7dd189ce0d92db11744172d8b966f11'
-  ];
-  var LS_KEY = 'lsq_used_codes_v1';
-  function $(id){ return document.getElementById(id); }
-  function showErr(msg){ var e=$('code-error'); if(!e) return; e.textContent=msg; e.classList.remove('hidden'); }
-  function hideErr(){ var e=$('code-error'); if(e){ e.textContent=''; e.classList.add('hidden'); } }
-  function getUsed(){ try{ var v=JSON.parse(localStorage.getItem(LS_KEY)||'[]'); return Array.isArray(v)?v:[]; }catch(e){ return []; } }
-  function markUsed(h){ try{ var u=getUsed(); if(u.indexOf(h)<0){ u.push(h); localStorage.setItem(LS_KEY, JSON.stringify(u)); } }catch(e){} }
-  function isUsed(h){ return getUsed().indexOf(h) >= 0; }
-  function canonical(raw){
-    var s=(raw||'').toUpperCase().replace(/[^A-Z0-9]/g,'');
-    if(s.indexOf('LS')===0){ s=s.slice(2); }
-    if(s.length!==8){ return null; }
-    return 'LS-'+s.slice(0,4)+'-'+s.slice(4);
-  }
-  function hexOf(buf){ var b=new Uint8Array(buf), s=''; for(var i=0;i<b.length;i++){ s+=('0'+b[i].toString(16)).slice(-2); } return s; }
-  /* 纯 JS SHA-256 兜底（仅 ASCII 口令码用得到；有 crypto.subtle 时优先用它） */
-  function sha256Sync(r){
-    function rr(v,a){ return (v>>>a)|(v<<(32-a)); }
-    var maxWord=Math.pow(2,32), result='';
-    var words=[], asciiBitLength=r.length*8;
-    var hash=sha256Sync.h=sha256Sync.h||[], k=sha256Sync.k=sha256Sync.k||[];
-    var primeCounter=k.length, isComposite={};
-    for(var candidate=2; primeCounter<64; candidate++){
-      if(!isComposite[candidate]){
-        for(var i=0;i<313;i+=candidate){ isComposite[i]=candidate; }
-        hash[primeCounter]=(Math.pow(candidate,.5)*maxWord)|0;
-        k[primeCounter++]=(Math.pow(candidate,1/3)*maxWord)|0;
-      }
-    }
-    r+='\x80';
-    while(r.length%64-56) r+='\x00';
-    for(var i=0;i<r.length;i++){
-      var j=r.charCodeAt(i); if(j>>8) return '';
-      words[i>>2]|=j<<((3-i)%4)*8;
-    }
-    words[words.length]=((asciiBitLength/maxWord)|0);
-    words[words.length]=(asciiBitLength);
-    for(var j=0;j<words.length;){
-      var w=words.slice(j,j+=16), oldHash=hash;
-      hash=hash.slice(0,8);
-      for(var i=0;i<64;i++){
-        var w15=w[i-15], w2=w[i-2];
-        var a=hash[0], e=hash[4];
-        var temp1=hash[7]
-          +(rr(e,6)^rr(e,11)^rr(e,25))
-          +((e&hash[5])^((~e)&hash[6]))
-          +k[i]
-          +(w[i]=(i<16)?w[i]:(w[i-16]+(rr(w15,7)^rr(w15,18)^(w15>>>3))+w[i-7]+(rr(w2,17)^rr(w2,19)^(w2>>>10)))|0);
-        var temp2=(rr(a,2)^rr(a,13)^rr(a,22))+((a&hash[1])^(a&hash[2])^(hash[1]&hash[2]));
-        hash=[(temp1+temp2)|0].concat(hash);
-        hash[4]=(hash[4]+temp1)|0;
-      }
-      for(var i=0;i<8;i++){ hash[i]=(hash[i]+oldHash[i])|0; }
-    }
-    for(var i=0;i<8;i++){
-      for(var j=3;j+1;j--){
-        var b=(hash[i]>>(j*8))&255;
-        result+=((b<16)?0:'')+b.toString(16);
-      }
-    }
-    return result;
-  }
-  function sha256Hex(str){
-    if(window.crypto && window.crypto.subtle && window.crypto.subtle.digest && window.TextEncoder){
-      return window.crypto.subtle.digest('SHA-256', new TextEncoder().encode(str)).then(hexOf);
-    }
-    return Promise.resolve(sha256Sync(str));
-  }
-  function verify(){
-    hideErr();
-    var input=$('code-input'), btn=$('btn-code');
-    if(!input || !btn) return;
-    var code=canonical(input.value);
-    if(!code){ showErr('请先输入口令码，例如 LS-AB12-CD34。'); return; }
-    btn.disabled=true; btn.textContent='正在核验…';
-    sha256Hex(code).then(function(hash){
-      btn.disabled=false; btn.textContent='开始测试';
-      if(CODE_HASHES.indexOf(hash)<0){ showErr('口令码不正确，请检查后重新输入。'); return; }
-      if(isUsed(hash)){ showErr('这个口令码已经用过了，请用新的口令码。'); return; }
-      markUsed(hash);
-      document.body.classList.remove('gated');
-      var g=$('view-gate'); if(g) g.classList.add('hidden');
-    }).catch(function(){
-      btn.disabled=false; btn.textContent='开始测试';
-      showErr('核验失败，请刷新页面再试一次。');
-    });
-  }
-  var btn=$('btn-code'), input=$('code-input');
-  if(btn) btn.addEventListener('click', verify);
-  if(input) input.addEventListener('keydown', function(e){ if(e.key==='Enter'){ verify(); } });
-})();
-</script>
 
 <script>
 /* ============ 扩充人物库（已内联进本文件，单文件离线版：450 位，与下方内置 50 位合并共 500 位） ============ */
@@ -671,7 +524,7 @@ var FIGURES_EXTRA=[
 ["司马光","宋 · 名臣史家","砸缸救友",[3,9,7,9,6,8],"你是司马光式的稳健派：小时候砸缸救人的冷静，长大后变成了对变法的步步为营。你信的是：治大国如烹小鲜，折腾不起。","隐藏反差面：温厚的他废除新法时毫不留情，一条不留。保守派的决绝，有时比改革派还狠。","一生轨迹：宝元进士，历仕四朝。因反对王安石变法退居洛阳十五年，专心编《资治通鉴》。哲宗即位后拜相，尽废新法，九个月后病逝，谥文正。","王安石","同年兼政敌。他们吵了一辈子，王安石死时，他上书朝廷厚恤其家。","苏轼","同属旧党却因河朔免役法与他争论。君子之争，也能争到脸红。","「我测出来是司马光：治大国如烹小鲜，别折腾是最大的智慧。」","他仍会编《通鉴》。只是废新法，他会留几条好的——全盘否定，是他晚年最该修正的一笔。"],
 ["张居正","明 · 改革家","一条鞭法",[3,10,10,6,1,9],"你是张居正式的铁腕首辅：以首辅之权行皇帝之实，考成法整顿吏治、一条鞭法充盈国库，硬给明朝续命五十年。你的效率，是独裁式的。","隐藏反差面：权倾天下的他生活奢华，与自己标榜的节俭判若两人。改革者的双标，是他身后被清算的把柄之一。","一生轨迹：嘉靖进士，隆庆年间入阁。万历初年任首辅，与太后、冯保结盟推行改革，国库充盈、边防稳固。在任十年病逝，身后被万历抄家清算，改革多废。","万历皇帝","他一手教大的皇帝学生。老师越强势，学生的逆反越致命。","高拱","被他联手冯保扳倒的前首辅。权力场上，先下手的人活得久。","「我测出来是张居正：效率面前，程序可以让路——代价我认。」","他仍会改革。只是对万历，他会多留三分君臣之礼——权臣的功业，最怕死后清算。"],
 ["王莽","汉 · 篡位改革家","托古改制",[4,9,9,6,4,8],"你是王莽式的超前改革者：土地国有、盐铁专营、废奴隶制，想法超前时代一千年。可惜步子太大、执行太烂，成了历史上最著名的『好心办坏事』。","隐藏反差面：谦恭俭让的圣人人设是他篡位前的伪装，称帝后却真心想推行那些理想主义政策。真假之间，他自己可能都分不清了。","一生轨迹：外戚出身，谦恭养望，篡汉建新。推行一连串复古改革，币制四改、土地王田，天下大乱。绿林军攻入长安，他被商人杜吴杀死，新朝十四年而亡。","刘秀","终结他的光武皇帝。理想主义输给了务实主义。","绿林赤眉","被他的改革逼反的民众。政策再超前，落不了地就是灾难。","「我测出来是王莽：想法超前一千年，落地能力欠了一千年。」","他仍会改革。只是节奏，他会放慢一百倍——他的教训写在历史上：超前半步是天才，超前十步是灾难。"],
-["桑弘羊","汉 · 经济学家","盐铁专营",[3,10,8,5,3,7],"你是桑弘羊式的财政天才：十三岁以心算闻名，盐铁官营、均输平准，一手给汉武帝的战争机器供血。国家没钱的时候，第一个想到的就是你这种人。","隐藏反差面：理财一生的他，最后卷入宫廷政变被杀。他算得清天下的账，算不清权力的账。","一生轨迹：商人之子，以能心算任侍中。协助汉武帝推行盐铁专营、均输平准、算缗告缗，国库充盈支撑漠北大战。盐铁会议上舌战儒生。晚年卷入燕王谋反案被诛。","霍光","同为辅政大臣的政敌。财政天才与政治老手，最后赢的是后者。","贤良文学","盐铁会议上与他辩论的儒生。国家该不该与民争利，他们吵出了中国经济思想史的名场面。","「我测出来是桑弘羊：账算得清，仗才打得赢。」","他仍会理财。只是辅政之争，他会早退一步——算得清钱的人，要学会算命。"],
+["桑弘羊","汉 · 经济学家","盐铁专营",[3,10,8,5,3,7],"你是桑弘羊式的财政天才：十三岁以心算闻名，盐铁官营、均输平准，一手给汉武帝的战争机器供血。国家没钱的时候，第一个想到的就是你这种人。","隐藏反差面：理财一生的他，最后卷入宫廷政变被杀。他算得清天下的账，算不清权力的账。","一生轨迹：商人之子，以能心算任侍中。协助汉武帝推行盐铁专营、均输平准、算缗告缗，国库充盈支撑漠北大战。盐铁会议上舌战儒生。晚年卷入燕王谋反案被诛。","霍光","同为辅政大臣的政敌。财政天才与政治老手，最后赢的是后者。","贤良文学","盐铁会议上与他辩论的儒生。国家该不该与民争利，他们吵出了中国经济思想史的名场面。","「我测出来是桑弘羊：账算得清，仗才打得赢。」","他仍会理财。只是辅政之争，他会早退一步——算得清钱的人，要学会看长远。"],
 ["曹植","魏 · 诗人","七步成诗",[9,4,5,6,5,7],"你是曹植式的才高八斗：斗酒成诗、下笔千言，才华是你的通行证也是你的催命符。在不拼才华的场合，你反而无所适从。","隐藏反差面：飘逸的诗仙气质下是政治上的天真：争储输了不说，还酒后失态连连。才华满格的人，情商常常欠费。","一生轨迹：曹操最宠爱的儿子，建安文学的领袖，作《洛神赋》传世。曹丕称帝后备受打压，屡徙封地。四十一岁忧郁而终，留下『本是同根生』的千古一叹。","杨修","最懂他才华的知己，也因这份懂而早死。聪明人之间的共鸣，有时是危险的。","曹丕","同根生的哥哥。赢了皇位的人，用一生防着输了的那个人。","「我测出来是曹植：才华我有八斗，世人欠我一个舞台。」","他仍会写诗。只是酒，他会少喝；储位，他会早早放下——才华用在诗里，比用在争位上活得久。"],
 ["嵇康","魏晋 · 名士","广陵绝响",[8,5,2,6,8,9],"你是嵇康式的绝不妥协：权贵司马昭请他出山，他写《与山巨源绝交书》当众打脸。你的自由标价太高，命都不换。","隐藏反差面：狂放的他其实养生达人，著《养生论》讲究得很。一边求生一边赴死，是他最拧巴也最动人的地方。","一生轨迹：竹林七贤领袖，工诗善琴，娶曹魏宗室女。拒绝与司马氏合作，因吕安案被钟会进谗构陷。四十岁临刑，索琴弹《广陵散》，叹『广陵散于今绝矣』，三千太学生请留不得。","山涛","写绝交书给他的朋友，却是真心为他好。成年人的友谊，有时藏在误解里。","钟会","进谗杀他的权臣。小人的嫉妒，是天才最常见的死法。","「我测出来是嵇康：自由标价太高，我的命都不够付——那就付了吧。」","他仍会写那封绝交书。《广陵散》他会提前教给学生——曲子，不该跟人一起走。"],
 ["阮籍","魏晋 · 名士","青白眼人",[8,6,2,6,9,6],"你是阮籍式的醉眼看世：看得惯的给青眼，看不惯的翻白眼。乱世里装醉六十天躲联姻，你的糊涂全是清醒装的。","隐藏反差面：放达的背后是至孝与至痛：母亲去世时他饮酒吃肉如常，下葬时却吐血数升。深情的人，表达方式总是拧着的。","一生轨迹：竹林七贤之一，善诗文、工五言。司马氏高压下佯狂避世，醉眠司马昭女房侧而不被罪。著《咏怀诗》八十二首，寄托幽深。五十四岁病逝，乱世全身而退。","嵇康","竹林里的知己。一个赴死一个装醉，乱世活法，各有各的难。","司马昭","他惹不起又躲不开的权臣。白眼翻给世界看，唯独对这个人要陪酒。","「我测出来是阮籍：看不惯的我翻白眼，看得清的我装糊涂。」","他仍会装醉。乱世里，清醒是奢侈品，他的活法已经是最优解。"],
@@ -840,7 +693,7 @@ var FIGURES_EXTRA=[
 ["杨业","宋 · 名将","无敌老将",[4,8,7,8,2,10],"你是杨业式的老将：杨家将的故事原型，金沙滩、陈家谷，雍熙北伐因监军掣肘、主帅不救，绝食而死。他的忠烈，是民间传说了千年的。","隐藏反差面：无敌的他其实降将出身（北汉），宋太宗的信任来之不易。所谓忠烈，是用一辈子证明的。","一生轨迹：麟州人，先仕北汉号杨无敌。归宋后任代州知州，雁门关大破辽军。雍熙北伐任西路副将，陈家谷之战监军王侁迫其出战、主帅潘美不援，力战被俘，绝食三日而死。","潘美","没有救援他的主帅。他的死，一半是辽军，一半是自己人。","辽将耶律斜轸","陈家谷的对手。老将的最后一战，打得悲壮。","「我测出来是杨业：无敌是虚名，忠烈是真的。」","他仍会战陈家谷。只是出兵前，他会把监军的掣肘先奏明朝廷——老将的命，不该断在小人手里。"],
 ["种世衡","宋 · 名将","种家军祖",[4,9,6,8,4,8],"你是种世衡式的边防建筑师：筑青涧城、用间除敌将，种家军三代守西北。他的本事不只在打仗，在经营——把边防做成了百年基业。","隐藏反差面：严谨的他其实极擅权谋：离间西夏李元昊君臣，手段比刀剑更利。","一生轨迹：洛阳人，种放之侄。历任鄜延路将领，筑青涧城扼西夏要冲。用间杀夏将野利兄弟。子孙种谔、种谊、种师道皆为名将，种家军为宋西军主力。六十三岁卒于环州任上。","李元昊","西夏开国之君。他的离间计，让元昊自断臂膀。","范仲淹","赏识他的上司。西线文武相得，是宋夏对峙里宋朝少有的亮色。","「我测出来是种世衡：边防是百年基业，我种下的是三代人。」","他仍会筑青涧城。他的答案是：边防不是一仗的事，是一家三代的事。"],
 ["吴玠","宋 · 名将","蜀口守护",[4,9,7,8,3,9],"你是吴玠式的蜀口铁闸：和尚原、饶凤关、仙人关三场大捷，把金军挡在四川门外一辈子。南宋的半壁江山，有一半是他守住的。","隐藏反差面：铁闸的他其实与弟弟吴璘配合无间，兄攻弟守。所谓名将，有时是两个人的合体。","一生轨迹：德顺军人，军吏出身。富平之败后收拢残部守和尚原，大破金兀术。历仙人关诸捷，保全四川。官至枢密副使，五十七岁病逝仙人关。弟吴璘继守蜀口三十年。","金兀术","被他挡在蜀口外的金将。兀术说：吴玠在，我不敢入蜀。","吴璘","他的弟弟兼继承人。兄弟守国门，是南宋最硬的一页。","「我测出来是吴玠：蜀口有我，金人一辈子进不来。」","他仍会守和尚原。他的答案是：国门这种地方，总要有人钉在那里。"],
-["刘锜","宋 · 名将","顺昌大捷",[5,8,7,8,3,9],"你是刘锜式的儒将：顺昌之战以两万破金兀术十万铁浮屠，八字军威震天下。他还是个诗人，军帐里写《鹧鸪天》——能文能武的将军，最难得。","隐藏反差面：儒将的他晚年被秦桧一党排挤，贬居衡州，呕血而终。能打的将军，输给了不能打的朝堂。","一生轨迹：将门出身，泾原路经略使。顺昌之战大破金军主力，兀术南侵以来金军首次大败。皖口之战再捷。后罢兵权，六十五岁含愤病逝，谥武穆（后改武忠）。","金兀术","顺昌的对手。铁浮屠的神话，碎在他的八字军面前。","秦桧","排挤他的权相。主和的朝廷，容不下主战的将军。","「我测出来是刘锜：顺昌两万破十万，我的八字军不是吃素的。」","他仍会战顺昌。只是对秦桧，他会多留个心眼——将军的敌人，一半在朝堂。"],
+["刘锜","宋 · 名将","顺昌大捷",[5,8,7,8,3,9],"你是刘锜式的儒将：顺昌之战以两万破金兀术十万铁浮屠，铁军威震天下。他还是个诗人，军帐里写《鹧鸪天》——能文能武的将军，最难得。","隐藏反差面：儒将的他晚年被秦桧一党排挤，贬居衡州，呕血而终。能打的将军，输给了不能打的朝堂。","一生轨迹：将门出身，泾原路经略使。顺昌之战大破金军主力，兀术南侵以来金军首次大败。皖口之战再捷。后罢兵权，六十五岁含愤病逝，谥武穆（后改武忠）。","金兀术","顺昌的对手。铁浮屠的神话，碎在他的铁军面前。","秦桧","排挤他的权相。主和的朝廷，容不下主战的将军。","「我测出来是刘锜：顺昌两万破十万，我的铁军不是吃素的。」","他仍会战顺昌。只是对秦桧，他会多留个心眼——将军的敌人，一半在朝堂。"],
 ["张世杰","宋 · 名将","崖山之将",[4,8,6,8,3,10],"你是张世杰式的最后守将：崖山海战连环船死战，宋亡之后他还想借安南之力再举——船翻人亡。他的忠诚，是给一个已经不存在的国家的。","隐藏反差面：出身成谜（一说金人）的他，对宋的忠烈超过许多宋人。所谓忠诚，与血统无关。","一生轨迹：范阳人，历任沿江招讨使等职。元军南下时与文天祥、陆秀夫共扶幼主。崖山之战败后，拥赵昺余部突围，飓风覆舟溺亡。宋亡三杰之一。","张弘范","崖山的元军统帅。两个姓张的将领，在崖山隔海对决了宋的国运。","陆秀夫","同扶幼主的丞相。崖山那一天，一个负帝投海，一个突围再战。","「我测出来是张世杰：国亡了我的旗还没倒，船翻了我也不降。」","他仍会战崖山。他的答案是：有些旗，倒下的姿势也是站着的。"],
 ["陆秀夫","宋 · 丞相","负帝投海",[4,7,5,10,4,10],"你是陆秀夫式的最后丞相：崖山败局已定，他先驱妻子入海，再负八岁赵昺跳海。君臣同死的那一幕，是中国历史上最决绝的忠诚注脚。","隐藏反差面：文臣的他其实组织过多次抵抗，军事布置颇有章法。所谓书生，在国难面前比许多武将更硬。","一生轨迹：楚州人，李庭芝幕僚。元军压境时任左丞相，与张世杰拥赵昺于崖山。祥兴二年崖山战败，负帝投海殉国，年四十四。从者十余万人多相继赴死。","张世杰","同守崖山的战友。一个投海一个突围，都是忠诚的形状。","元军的招降","他拒绝了一生的东西。有些头，低下去就再也抬不起来。","「我测出来是陆秀夫：国可以亡，气节不能亡，我陪小皇帝走完最后一程。」","他仍会负帝投海。他的选择没有第二种写法——这是他留给历史的答案。"],
 ["孙中山","近代 · 革命家","天下为公",[6,8,9,9,4,9],"你是孙中山式的屡败屡战者：十次起义十次失败，第十一次武昌的枪声替他完成了。他的本事不是打仗，是让全中国相信：皇帝是可以没有的。","隐藏反差面：革命家的他其实是个医生出身，行医时悟出医人不如医国。听诊器换成笔，是他一生的转弯。","一生轨迹：广东香山人，学医于香港。创兴中会、同盟会，倡三民主义。武昌起义后任临时大总统，让位袁世凯后致力铁路与实业。晚年联俄联共改组国民党，五十九岁病逝北京。","黄兴","革命的搭档，冲锋在前的人。孙文的旗，黄兴的命，是辛亥的双璧。","袁世凯","窃取革命果实的北洋枭雄。他的让位，是共和最贵的一课。","「我测出来是孙中山：十次失败不算完，第十一次就是天下。」","他仍会革命。只是让位那一步，他会加一道锁——共和的果实，不该轻易交给野心家。"],
@@ -1096,7 +949,7 @@ var QUESTIONS = [
  {theme:"变 · 变故", text:"计划被彻底打乱：订好的行程黄了、谈好的合作飞了。你的内心 OS 是？", opts:[
    {t:"塞翁失马——说不定转角就有更好的，收拾心情重新出发", w:{A:2,D:2}},
    {t:"迅速切换 B 计划。我的字典里，备选方案永远不止一个", w:{B:3,C:1}},
-   {t:"难受是真难受，但命里有时终须有，先把眼前的日子过好", w:{E:2,D:2}},
+   {t:"难受是真难受，但该有的终须有，先把眼前的日子过好", w:{E:2,D:2}},
    {t:"不服。原地重整旗鼓，换条路也要走到同一个目的地", w:{F:3,C:1}}]},
  {theme:"终 · 理想", text:"最后一个问题，凭直觉选：如果这一生只能留下一句评价，你最想听见的是？", opts:[
    {t:"「他活得真尽兴，从没辜负过自己。」", w:{A:3,F:1}},
@@ -1743,11 +1596,11 @@ $('btn-copy').addEventListener('click',function(){
 </script>
 <script>
 /* ================================================================
-   生辰小笺 + 命盘小注 + 轻量紫微排盘 + 相学自测
+   你的小档案 + 人生轨迹图小注 + 轻量人生轨迹图 + 性格小测
    全部本地计算：不联网、不上传、不保存。仅供娱乐参考。
-   紫微部分按公开的标准排盘算法（倪海厦《天纪》体系通行口诀）实现：
-   安命宫身宫、五虎遁定宫干、纳音定五行局、起紫微、十四主星、
-   左辅右弼文昌文曲禄存羊陀魁钺等辅星、生年四化、简易格局与大限。
+   人生轨迹图部分按公开的标准算法实现：
+   安人生主宫、人生副宫、定各格干支、出生音律定性格标签局、起人生轨迹图、十四主位、
+   左辅右弼文昌文曲禄存羊陀魁钺等辅星、生年四象变化、简易格局与十年段。
    ================================================================ */
 var $B=function(id){return document.getElementById(id);};
 var BIRTH={y:0,m:0,d:0,hour:-1,sex:''};
@@ -1800,14 +1653,14 @@ var BRANCHES=['子','丑','寅','卯','辰','巳','午','未','申','酉','戌',
 var ANIMALS=['鼠','牛','虎','兔','龙','蛇','马','羊','猴','鸡','狗','猪'];
 var STEM_EL=['木','木','火','火','土','土','金','金','水','水'];
 var BRANCH_EL=['水','土','木','木','土','火','火','土','金','金','土','水'];
-var NAYIN_EL=['金','火','木','土','金','火','水','土','金','木','水','土','火','木','水','金','火','木','土','金','木','火','水','土','金','木','土','火','木','水']; /* 六十甲子两两一组纳音五行 */
+var NAYIN_EL=['金','火','木','土','金','火','水','土','金','木','水','土','火','木','水','金','火','木','土','金','木','火','水','土','金','木','土','火','木','水']; /* 六十甲子两两一组出生音律性格标签 */
 function yearPillar(lunarYear){
   var s=((lunarYear-4)%10+10)%10, b=((lunarYear-4)%12+12)%12;
   var gzIdx=((lunarYear-4)%60+60)%60;
   return {stem:s, branch:b, gz:STEMS[s]+BRANCHES[b], el:STEM_EL[s], nayin:NAYIN_EL[Math.floor(gzIdx/2)]};
 }
 
-/* ---------- 星座 ---------- */
+/* ---------- 性格标签 ---------- */
 function zodiacOf(m,d){
   var bounds=[[1,19],[2,18],[3,20],[4,19],[5,20],[6,21],[7,22],[8,22],[9,22],[10,23],[11,22],[12,21]];
   var idx;
@@ -1818,7 +1671,7 @@ function zodiacOf(m,d){
   return {n:names[idx], el:els[idx], trait:trs[idx]};
 }
 
-/* ---------- 生辰速览（欢迎页即时预览） ---------- */
+/* ---------- 你的小档案速览（欢迎页即时预览） ---------- */
 function birthInfo(){
   if(!(BIRTH.y&&BIRTH.m&&BIRTH.d)) return null;
   var lu=solarToLunar(BIRTH.y,BIRTH.m,BIRTH.d);
@@ -1831,11 +1684,11 @@ function birthInfo(){
 function renderBirthLive(){
   var el=$B('bd-live'); if(!el) return;
   var bi=birthInfo();
-  if(!bi){ el.textContent='尚未填写生辰——填好年月日，这里会先算出你的星座、属相与五行。'; return; }
-  el.innerHTML='已算得：<b>'+bi.zodiac.n+'</b>（'+bi.zodiac.el+'） · 属<b>'+bi.animal+'</b>（农历'+bi.lunar.year+'年'+(bi.lunar.leap?'闰':'')+bi.lunar.month+'月'+bi.lunar.day+'日） · 年柱 <b>'+bi.pillar.gz+'</b>，主五行 <b>'+bi.pillar.el+'</b>，纳音'+bi.pillar.nayin+'；年柱五行有 '+bi.present.join('、')+'，暂缺 '+bi.missing.join('、')+'。'+(BIRTH.hour>=0?'时辰已填，结果页附紫微命盘详解。':'未填时辰：结果页的紫微小注为通用版，填时辰后更全。');
+  if(!bi){ el.textContent='尚未填写你的小档案——填好年月日，这里会先算出你的性格标签。'; return; }
+  el.innerHTML='已算得：<b>'+bi.zodiac.n+'</b>（'+bi.zodiac.el+'） · 属<b>'+bi.animal+'</b>（农历'+bi.lunar.year+'年'+(bi.lunar.leap?'闰':'')+bi.lunar.month+'月'+bi.lunar.day+'日） · 年柱 <b>'+bi.pillar.gz+'</b>，主性格标签 <b>'+bi.pillar.el+'</b>，出生音律'+bi.pillar.nayin+'；年柱性格标签有 '+bi.present.join('、')+'，暂缺 '+bi.missing.join('、')+'。'+(BIRTH.hour>=0?'出生时段已填，结果页附人生轨迹图详解。':'未填出生时段：结果页的人生轨迹图小注为通用版，填出生时段后更全。');
 }
 
-/* ---------- 相学自测题 ---------- */
+/* ---------- 性格小测题 ---------- */
 var PALM_QS=[
  {key:'thumb',q:'a · 你的大拇指，是直的还是能向后弯？',opts:[['straight','比较直，掰不弯'],['bent','能明显向后弯']]},
  {key:'finger',q:'b · 食指和无名指，哪个长？',opts:[['index','食指更长'],['ring','无名指更长'],['equal','差不多一样长']]},
@@ -1866,12 +1719,12 @@ try{
 }catch(e){}
 
 /* ================================================================
-   紫微斗数轻量排盘（标准算法）
+   人生轨迹图算法轻量排盘（标准算法）
    地支序：子0 丑1 寅2 卯3 辰4 巳5 午6 未7 申8 酉9 戌10 亥11
    ================================================================ */
-var PALACE_NAMES=['命宫','兄弟宫','夫妻宫','子女宫','财帛宫','疾厄宫','迁移宫','交友宫','官禄宫','田宅宫','福德宫','父母宫'];
+var PALACE_NAMES=['人生主宫','兄弟宫','夫妻宫','子女宫','财帛宫','疾厄宫','迁移宫','交友宫','官禄宫','田宅宫','福德宫','父母宫'];
 var PALACE_TOPIC={
- '命宫':'主一生的性格底色与人生格局，是全盘的圆心，其余十一宫都围着它转。',
+ '人生主宫':'主一生的性格底色与人生格局，是全盘的圆心，其余十一宫都围着它转。',
  '兄弟宫':'主兄弟姐妹与平辈知己的缘分厚薄，也看合伙、搭档是否得力。',
  '夫妻宫':'主感情模式与配偶特质，看你容易被什么样的人吸引、又容易卡在哪一类关系里。',
  '子女宫':'主子女缘与晚辈缘，也看作品、项目这类「亲手养大的东西」的成败。',
@@ -1885,7 +1738,7 @@ var PALACE_TOPIC={
  '父母宫':'主与父母长辈的缘分与早年家境，也看文书、契约与名分之事。'
 };
 var STAR_MEAN={
- '紫微':'帝星坐守，自尊与领导欲都强，要的是舞台与尊重；格局高时能扛事，落陷时容易端着架子放不下。',
+ '人生轨迹图':'帝星坐守，自尊与领导欲都强，要的是舞台与尊重；格局高时能扛事，落陷时容易端着架子放不下。',
  '天机':'智星，主谋略与变化，脑子转得快、点子多；长处是应变，短处是想得太多、动手太晚。',
  '太阳':'光与热之星，主付出与名声，热心、爱张罗、要面子；越是白天生人越得力，怕的是燃烧自己照亮别人。',
  '武曲':'财星兼将星，主执行与决断，做事干脆、对钱敏感；刚硬有余，柔软不足，宜学一点迂回。',
@@ -1902,7 +1755,7 @@ var STAR_MEAN={
 };
 /* 庙旺陷（简表，子→亥）：庙/旺/得/利/平/闲/陷 */
 var BRIGHT={
- '紫微':['平','庙','得','旺','庙','利','庙','庙','得','旺','庙','利'],
+ '人生轨迹图':['平','庙','得','旺','庙','利','庙','庙','得','旺','庙','利'],
  '天机':['庙','陷','得','旺','利','平','庙','陷','得','旺','利','平'],
  '太阳':['陷','平','庙','庙','旺','得','庙','平','利','陷','陷','陷'],
  '武曲':['旺','庙','利','得','庙','平','旺','庙','利','得','庙','平'],
@@ -1918,9 +1771,9 @@ var BRIGHT={
  '破军':['旺','庙','平','陷','旺','庙','旺','庙','平','陷','旺','庙']
 };
 var SIHUA_TABLE={ /* 年干 → [禄,权,科,忌] */
- 0:['廉贞','破军','武曲','太阳'],1:['天机','天梁','紫微','太阴'],2:['天同','天机','文昌','廉贞'],
+ 0:['廉贞','破军','武曲','太阳'],1:['天机','天梁','人生轨迹图','太阴'],2:['天同','天机','文昌','廉贞'],
  3:['太阴','天同','天机','巨门'],4:['贪狼','太阴','右弼','天机'],5:['武曲','贪狼','天梁','文曲'],
- 6:['太阳','武曲','太阴','天同'],7:['巨门','太阳','文曲','文昌'],8:['天梁','紫微','左辅','武曲'],
+ 6:['太阳','武曲','太阴','天同'],7:['巨门','太阳','文曲','文昌'],8:['天梁','人生轨迹图','左辅','武曲'],
  9:['破军','巨门','太阴','贪狼']
 };
 var LUCUN=[2,3,5,6,5,6,8,9,11,0]; /* 年干→禄存地支 */
@@ -1928,9 +1781,9 @@ var KUIYUE={0:[1,7],1:[0,8],2:[11,9],3:[11,9],4:[1,7],5:[0,8],6:[1,7],7:[6,2],8:
 function ziweiChart(bi){
   var lu=bi.lunar, hour=BIRTH.hour, stemIdx=bi.pillar.stem;
   var monthPalace=(2+(lu.month-1))%12;
-  var ming=(monthPalace-hour+12)%12;               /* 命宫地支 */
-  var shen=(monthPalace+hour)%12;                  /* 身宫地支 */
-  /* 五虎遁：寅宫天干 */
+  var ming=(monthPalace-hour+12)%12;               /* 人生主宫地支 */
+  var shen=(monthPalace+hour)%12;                  /* 人生副宫地支 */
+  /* 寅宫天干 */
   var yinStem=((stemIdx%5)*2+2)%10;
   function palaceStem(branch){ return (yinStem+((branch-2+12)%12))%10; }
   var mingStem=palaceStem(ming);
@@ -1938,7 +1791,7 @@ function ziweiChart(bi){
   for(nn=0;nn<60;nn++){ if(nn%10===mingStem && nn%12===ming){ jiaziIdx=nn; break; } }
   var nayinEl=NAYIN_EL[Math.floor(jiaziIdx/2)];
   var ju={'水':2,'木':3,'金':4,'土':5,'火':6}[nayinEl];
-  /* 起紫微：局数除生日，商起寅，余奇退偶进 */
+  /* 起人生轨迹图：局数除生日，商起寅，余奇退偶进 */
   var day=lu.day, q=Math.ceil(day/ju), r=q*ju-day, pos=q-1;
   if(r>0) pos=(r%2===1)?pos-r:pos+r;
   var ziwei=((2+pos)%12+12)%12;
@@ -1946,7 +1799,7 @@ function ziweiChart(bi){
   var stars={}; /* branch -> [{name, aux, hua}] */
   function put(branch,name,aux){ (stars[branch]=stars[branch]||[]).push({name:name,aux:!!aux}); }
   var ZW_OFF={'天机':-1,'太阳':-3,'武曲':-4,'天同':-5,'廉贞':-8};
-  put(ziwei,'紫微',false);
+  put(ziwei,'人生轨迹图',false);
   for(var k in ZW_OFF) put(((ziwei+ZW_OFF[k])%12+12)%12,k,false);
   var TF_OFF={'太阴':1,'贪狼':2,'巨门':3,'天相':4,'天梁':5,'七杀':6,'破军':10};
   for(var k2 in TF_OFF) put((tianfu+TF_OFF[k2])%12,k2,false);
@@ -1961,10 +1814,10 @@ function ziweiChart(bi){
   /* 天马（按年支三合） */
   var tianma={0:2,4:2,8:2,2:8,6:8,10:8,1:11,5:11,9:11,3:5,7:5,11:5}[bi.pillar.branch];
   put(tianma,'天马',true);
-  /* 四化 */
+  /* 四象变化 */
   var sihua=SIHUA_TABLE[stemIdx], huaOf={};
   ['禄','权','科','忌'].forEach(function(h,i){ huaOf[sihua[i]]=h; });
-  /* 十二宫：命宫逆行布宫 */
+  /* 十二格：人生主宫逆行布宫 */
   var palaces=[];
   for(var i=0;i<12;i++){
     var br=((ming-i)%12+12)%12;
@@ -1974,17 +1827,17 @@ function ziweiChart(bi){
   function starInPalace(p,name){ return p.stars.some(function(x){return x.name===name;}); }
   function mainStars(p){ return p.stars.filter(function(x){return !x.aux;}).map(function(x){return x.name;}); }
   var mingPalace=palaces[0];
-  /* 三方四正（命宫、对宫、+4、+8） */
+  /* 三方四正（人生主宫、对宫、+4、+8） */
   var sanfang=[palaces[0], palaces[6], palaces[4], palaces[8]];
   function inSanfang(name){ return sanfang.some(function(p){return starInPalace(p,name);}); }
   /* 格局（简易判定，取最显著的一个） */
   var pattern=null;
   function P(n,d){ if(!pattern) pattern={n:n,d:d}; }
-  if(starInPalace(mingPalace,'紫微')&&starInPalace(mingPalace,'天府')) P('紫府同宫格','紫微、天府同坐命宫，帝星与库星相会，格局稳重而有底气：既有主见又懂得积累，是能扛事也能守成的命式。人生宜走「先立业、再立家」的稳进路线，最忌少年得志时把底子挥霍掉。');
-  if(starInPalace(mingPalace,'紫微')&&starInPalace(mingPalace,'七杀')) P('紫微七杀格','紫微化杀为权，帝星遇上将星，主见强、决断狠，适合在变动中开局、在压力下立威。人生多先难后成，中年后的格局比青年时大得多。');
-  if(starInPalace(mingPalace,'紫微')&&starInPalace(mingPalace,'破军')) P('紫微破军格','紫微坐破军，先破后立：人生常有推倒重来的章节，但每次重来都站得更高。宜从事开创型、变革型的事，最怕安于现状把锐气磨没。');
-  if(starInPalace(mingPalace,'紫微')&&starInPalace(mingPalace,'贪狼')) P('紫微贪狼格','帝星逢桃花欲望之星，才华、交际与野心俱全，是天生的舞台型人物。机会多、诱惑也多，能在声色场里守住主线的人，成就最大。');
-  if(inSanfang('七杀')&&inSanfang('破军')&&inSanfang('贪狼')) P('杀破狼格','七杀、破军、贪狼会于三方，是紫微里最著名的变动格局：一生多转折、多开局，安稳日子反而闷。宜动不宜静，适合开创、业务、军警、技术革新等「在变化里吃饭」的路；早年的折腾，都是中年的本钱。');
+  if(starInPalace(mingPalace,'人生轨迹图')&&starInPalace(mingPalace,'天府')) P('紫府同宫格','人生轨迹图、天府同坐人生主宫，帝星与库星相会，格局稳重而有底气：既有主见又懂得积累，是能扛事也能守成的命式。人生宜走「先立业、再立家」的稳进路线，最忌少年得志时把底子挥霍掉。');
+  if(starInPalace(mingPalace,'人生轨迹图')&&starInPalace(mingPalace,'七杀')) P('人生轨迹图七杀格','人生轨迹图化杀为权，帝星遇上将星，主见强、决断狠，适合在变动中开局、在压力下立威。人生多先难后成，中年后的格局比青年时大得多。');
+  if(starInPalace(mingPalace,'人生轨迹图')&&starInPalace(mingPalace,'破军')) P('人生轨迹图破军格','人生轨迹图坐破军，先破后立：人生常有推倒重来的章节，但每次重来都站得更高。宜从事开创型、变革型的事，最怕安于现状把锐气磨没。');
+  if(starInPalace(mingPalace,'人生轨迹图')&&starInPalace(mingPalace,'贪狼')) P('人生轨迹图贪狼格','帝星逢桃花欲望之星，才华、交际与野心俱全，是天生的舞台型人物。机会多、诱惑也多，能在声色场里守住主线的人，成就最大。');
+  if(inSanfang('七杀')&&inSanfang('破军')&&inSanfang('贪狼')) P('杀破狼格','七杀、破军、贪狼会于三方，是人生轨迹图里最著名的变动格局：一生多转折、多开局，安稳日子反而闷。宜动不宜静，适合开创、业务、军警、技术革新等「在变化里吃饭」的路；早年的折腾，都是中年的本钱。');
   if(inSanfang('天机')&&inSanfang('太阴')&&inSanfang('天同')&&inSanfang('天梁')) P('机月同梁格','天机、太阴、天同、天梁会齐，主清贵与专业：适合文教、行政、研究、顾问等靠脑力与口碑立身的路。格局宜稳进，不宜豪赌，名声就是最大的资产。');
   if(inSanfang('天府')&&inSanfang('天相')) P('府相朝垣格','天府、天相朝命，主得人助、得体面：做事有靠山、有平台，适合在组织与体系里步步高升。最忌单打独斗，借力使力是你的天赋。');
   if(starInPalace(mingPalace,'巨门')&&(mingPalace.branch===0||mingPalace.branch===6)) P('石中隐玉格','巨门坐子午，如玉藏石中：才华要经磨砺才发光，早年容易被误解、被埋没，中年后凭专业与口碑翻盘。宜深耕一门手艺或学问，忌频繁换赛道。');
@@ -1992,9 +1845,9 @@ function ziweiChart(bi){
   if(luPal&&sanfang.indexOf(luPal)>=0&&hasLuCun) P('双禄朝垣格','化禄与禄存同会三方，主财源有根、机会自来：赚钱的门路往往不止一条。宜把运气落成资产与口碑，最忌把好运当无限额度挥霍。');
   if(!pattern){
     var ms=mainStars(mingPalace);
-    pattern={n:(ms.length?ms.join('')+'坐命':'命宫无主星（借对宫论）'), d:'以命宫主星为骨、身宫为用：主星的性子就是你给人的第一印象，身宫落点则是你中年后越活越明显的样子。此格无固定成式，胜在可塑性强——后天选择对你的影响，比多数人更大。'};
+    pattern={n:(ms.length?ms.join('')+'坐命':'人生主宫无主星（借对宫论）'), d:'以人生主宫主星为骨、人生副宫为用：主星的性子就是你给人的第一印象，人生副宫落点则是你中年后越活越明显的样子。此格无固定成式，胜在可塑性强——后天选择对你的影响，比多数人更大。'};
   }
-  /* 大限：局数起运，阳男阴女顺、阴男阳女逆 */
+  /* 十年段：局数起运，阳男阴女顺、阴男阳女逆 */
   var yangStem=(stemIdx%2===0);
   var forward=BIRTH.sex? ((yangStem&&BIRTH.sex==='M')||(!yangStem&&BIRTH.sex==='F')) : null;
   var dx=[];
@@ -2007,32 +1860,32 @@ function ziweiChart(bi){
 var HUA_MEAN={'禄':'主顺遂、财源与人缘，落在哪一宫，哪一宫的事就容易有「多出来」的好处。','权':'主掌控与话语权，落宫之事你会想亲手抓、也抓得住，但要防过刚。','科':'主名声与贵人，落宫之事容易出成绩、被看见，适合经营口碑。','忌':'主牵挂与功课，落宫是这一生反复要修的题——不是坏，是放不下。'};
 
 /* ================================================================
-   相学解读
+   性格小测解读
    ================================================================ */
 var PALM_READ={
  thumb:{straight:'拇指直、不易弯：主性格刚硬、有原则，认定的事很难被说动。好处是靠得住、能扛事；功课是学一点弹性——太直的拇指，做人容易硬碰硬，偶尔弯一下，不是投降，是省力。',bent:'拇指向后弯得动：主随和好商量、人缘好，谁都愿意跟你打交道。短板是原则容易被气氛带走：答应的时候痛快，事后才发现把自己搭进去了。立一条不商量的底线，随和才不吃亏。'},
  finger:{index:'食指长于无名指：主语言与记忆见长、表达欲旺，野心与事业心藏在骨子里；运动协调相对是短板，要靠后天练。这类人适合靠嘴、靠脑、靠组织能力吃饭，越到中年越吃香。',ring:'无名指长于食指：主立体思维强、空间感与协调性好，情绪相对稳定、不容易焦虑。动手类、审美类、技术类的事上手快；功课是把优势说出来——你常常做得比说得多。',equal:'食指与无名指差不多长：主正直诚实、不好走捷径，答应的事会做到，讨厌欠人情。这类人赢在口碑：短期看吃亏，长期看，信任就是你最大的资产。'},
- palm:{longflesh:'拇指长、掌肉厚：主得祖荫、脑子清楚，事业根基稳；肉为财，掌厚主能聚财、不漏财。这是手相里很稳的组合，宜把「稳」用在长线布局上，别浪费在小聪明上。',longbone:'拇指长、掌露骨：主聪明、有事业心，祖辈余荫不薄；但露骨主漏财——钱来得快去得也快，多半花在人情与面子上。给自己立一条硬规矩：先存后花，骨相的漏，要靠习惯补。',shortflesh:'拇指短、掌肉厚：主根基不在祖荫、在自身积累；掌肉厚主能聚财、日子越过越实。这类人是典型的晚发型：年轻时不显山不露水，中年后家底最厚。',shortbone:'拇指短、掌露骨：主白手起家型，祖荫薄、漏财快，早年容易辛苦。讲究阴阳平衡：骨多肉少，要在「守」字上下功夫——记账、保险、留备用金，都是给自己补肉。'}
+ palm:{longflesh:'拇指长、掌肉厚：主得祖荫、脑子清楚，事业根基稳；肉为财，掌厚主能聚财、不漏财。这是手型性格里很稳的组合，宜把「稳」用在长线布局上，别浪费在小聪明上。',longbone:'拇指长、掌露骨：主聪明、有事业心，祖辈余荫不薄；但露骨主漏财——钱来得快去得也快，多半花在人情与面子上。给自己立一条硬规矩：先存后花，骨相的漏，要靠习惯补。',shortflesh:'拇指短、掌肉厚：主根基不在祖荫、在自身积累；掌肉厚主能聚财、日子越过越实。这类人是典型的晚发型：年轻时不显山不露水，中年后家底最厚。',shortbone:'拇指短、掌露骨：主白手起家型，祖荫薄、漏财快，早年容易辛苦。讲究阴阳平衡：骨多肉少，要在「守」字上下功夫——记账、保险、留备用金，都是给自己补肉。'}
 };
 var FACE_READ={
  forehead:{full:'额头饱满（上庭，管少年运与祖荫）：主早年得长辈荫庇、思路开阔，少年运相对顺，读书悟性好。上庭好的人起跑占便宜，功课在中庭——把好起点兑现成中年的实力。',narrow:'额头窄小或凹陷（上庭）：主少年运多波折、祖荫薄，性格里有一股固执劲。这不是命差，是起跑靠自己：早年的坎坷练出的独立与韧性，是别人用钱买不到的本钱。'},
  nose:{highflesh:'鼻梁高而有肉（鼻居面部中央，属土、主财）：主财运通达、情商高、会来事。鼻根连心肺、鼻梁连肝胆、鼻头连脾胃——鼻子有肉的人，往往身心状态也稳。守住这份「通」，别让贪心堵了路。',highbone:'鼻梁高而露骨：主能力强、眼光高，但包容度偏低、爱挑剔。财运靠本事不靠人缘，合作时容易因较真得罪人。露骨主「挑」：把挑剔用在作品上，是匠心；用在人身上，是人缘的漏。',low:'鼻梁偏低：主财运走的是稳健路线，不靠横财靠积累；早年财路平平，中年后凭手艺与口碑渐入佳境。鼻主财也主自我：梁低的人自我感不张扬，反而容易得人助。'},
  browskin:{wide:'眉间距宽：主心大、不爱计较，气量宽所以少生气、少内耗。这类人朋友多、路子宽，功课是别把「心大」过成「心粗」——大事上要留个心眼。',narrow:'眉间距窄：主心思细、想得深，容易把小事放在心上。细致是专业里的宝贝，也是情绪里的负担。学会把心事说出来、写下来，别让眉间的那点窄，挤住了一生的舒展。',thin:'皮肤偏薄：主敏感、感受力强，担不住大福大压——薄皮肤的人宜走「轻资产」人生：少扛事、多养神，环境对了，敏感就是雷达；环境错了，先换环境再谈努力。',thick:'皮肤偏厚：主钝感力强、抗压耐造，福气压得住、委屈咽得下。这类人宜扛大梁，功课是别把「能扛」当无限额度——厚皮肤的人倒下，往往是毫无预兆的那种。'}
 };
-var XIANG_GENERAL_PALM='<h5>手相通论 · 五指</h5>'
+var XIANG_GENERAL_PALM='<h5>手型性格通论 · 五指</h5>'
 +'<p><b>拇指</b>主意志与祖荫：长而直者有主见、得长辈之力，短者靠自己打拼；能后弯者随和，过直者刚硬——刚柔之间，就是一个人的处世弹性。<b>食指</b>主野心与表达：长者语言、记忆与领导欲强，是事业型的配置。<b>中指</b>最长，主自我与规矩感：中指正直者做事有分寸，偏斜者容易钻牛角尖。<b>无名指</b>主审美、协调与情绪稳定：长者立体思维好、焦虑感低。<b>小指</b>主口才、社交与子女缘：小指过三关（过无名指第一节横纹）者，能说会道、人缘不差。</p>'
-+'<h5>手相通论 · 三大主线与掌肉九宫</h5>'
-+'<p><b>生命线</b>看的不是寿命，是体力与生命力的走势：弧度大、环抱拇指根部（金星丘）饱满者，精力与欲望都旺；线浅而断者，提醒的是节奏——别透支。<b>智慧线</b>主思维方式：长而下垂者想得深、偏感性，平直者理性果断、重实效；起点与生命线分离大者，胆子与独立性都强。<b>感情线</b>主情感模式：长达食中指间者重情而克制，短者直来直去；链状多岛者，感情里容易多想。掌肉厚主能聚（肉为财），露骨主耗散，要阴阳平衡：太厚则惰，太薄则劳。掌心分九宫，中央明堂主心性，艮宫（拇指根）主根基与田宅，震宫主行动，巽宫主财富欲望，离宫主名声，坤宫主包容，兑宫主口才与收获，乾宫主贵人与父亲，坎宫主根基与欲望——哪宫饱满，哪方面就占便宜；哪宫塌陷，就在哪方面多用心。</p>';
-var XIANG_GENERAL_FACE='<h5>面相通论 · 三庭与三庭五眼</h5>'
++'<h5>手型性格通论 · 三大主线与掌肉分区</h5>'
++'<p><b>活力线</b>看的不是寿命，是体力与生命力的走势：弧度大、环抱拇指根部饱满者，精力与欲望都旺；线浅而断者，提醒的是节奏——别透支。<b>思维线</b>主思维方式：长而下垂者想得深、偏感性，平直者理性果断、重实效；起点与活力线分离大者，胆子与独立性都强。<b>情感线</b>主情感模式：长达食中指间者重情而克制，短者直来直去；链状多岛者，感情里容易多想。掌肉厚主能聚（肉为财），露骨主耗散，要阴阳平衡：太厚则惰，太薄则劳。掌心分九个区，中央主心性，拇指根主根基，掌侧主行动与口才——哪区饱满，哪方面就占便宜；哪区塌陷，就在哪方面多用心。</p>';
+var XIANG_GENERAL_FACE='<h5>脸型性格通论 · 三庭与三庭五眼</h5>'
 +'<p><b>上庭</b>（发际到眉）主少年运、祖荫与智力：饱满者早年顺、得长辈力。<b>中庭</b>（眉到鼻尖）主中年运、自我与财运：鼻居中庭中央，属土、主财，是全脸的「财库」。<b>下庭</b>（鼻尖到下巴）主晚年运、福禄与根基：下巴圆厚者晚景稳、能聚人。三庭匀称者一生节奏稳；哪庭偏短，哪段人生就要多用力。<b>三庭五眼</b>是比例尺：脸宽约五只眼睛的宽度、发际到下巴约三庭等分，比例匀者相貌协调、运势平稳——比例不是美丑标准，是「匀不匀」的标准。</p>'
-+'<h5>面相通论 · 五官与九宫气色</h5>'
-+'<p><b>眉</b>主情与寿：眉宽（眉距宽）心大少生气，眉浓者重情，眉淡者情淡，不是无情是省力。<b>眼</b>看神：相由心生，眼最藏不住——眼神清定者心定，眼神游移者事多；看人先看眼，是相学的第一课。<b>鼻</b>主财与自我：高而有肉者财运通、情商高，露骨者挑剔；鼻根连心肺、鼻梁连肝胆、鼻头连脾胃，鼻子也是半张健康图。<b>口</b>主食禄与信用：口大吃四方、口小守得住，唇厚重情、唇薄言利——说话的分寸，就是口的风水。<b>耳</b>终身生长、主福与肾气：耳大贴脑者得长辈荫、耳垂厚者福厚，耳是越老越要看的部位。<b>九宫面相</b>以洛书布脸：额头居离宫（9）主名声与少年，下巴居坎宫（1）主根基与晚年，鼻居中宫（5）主财与自我，左颊震宫（3）主行动与兄弟，右颊兑宫（7）主口才与收获，两眉间印堂主命宫看气色总开关。各宫看气色：明润为佳、暗滞为滞——气色是当下的天气，不是终身的气候：睡一觉、养一周，气色就变，这正是「相可变」的证据。皮肤薄者敏感、感受力强，担不住大福，要养；皮肤厚者耐受、抗压，福压得住。最后记住那句：相由心生，相可变——今天看到的相，是过去的心念结的果；今后的相，长在今天的心念上。</p>';
++'<h5>脸型性格通论 · 五官与气色</h5>'
++'<p><b>眉</b>主情与寿：眉宽（眉距宽）心大少生气，眉浓者重情，眉淡者情淡，不是无情是省力。<b>眼</b>看神：相由心生，眼最藏不住——眼神清定者心定，眼神游移者事多；看人先看眼，是性格小测的第一课。<b>鼻</b>主财与自我：高而有肉者财运通、情商高，露骨者挑剔；鼻根连心肺、鼻梁连肝胆、鼻头连脾胃，鼻子也是半张健康图。<b>口</b>主食禄与信用：口大吃四方、口小守得住，唇厚重情、唇薄言利——说话的分寸，就是口的风水。<b>耳</b>终身生长、主福与肾气：耳大贴脑者得长辈荫、耳垂厚者福厚，耳是越老越要看的部位。<b>脸型九区</b>来看：额头（9）主名声与少年，下巴（1）主根基与晚年，鼻居中（5）主财与自我，左颊（3）主行动与兄弟，右颊（7）主口才与收获，两眉间印堂是看气色的总开关。各宫看气色：明润为佳、暗滞为滞——气色是当下的天气，不是终身的气候：睡一觉、养一周，气色就变，这正是「相可变」的证据。皮肤薄者敏感、感受力强，担不住大福，要养；皮肤厚者耐受、抗压，福压得住。最后记住那句：相由心生，相可变——今天看到的相，是过去的心念结的果；今后的相，长在今天的心念上。</p>';
 
 /* ================================================================
-   结果页挂载：命盘小注 / 紫微小注 / 相学小注 / 两大详解区
+   结果页挂载：人生轨迹图小注 / 人生轨迹图小注 / 性格小测 / 两大详解区
    ================================================================ */
 function dimElementOf(fig){
-  /* 由人物六维画像折算一个主导五行（娱乐对照用）：木D仁厚 火A+F 土E 金C 水B */
+  /* 由人物六维画像折算一个主导性格标签（娱乐对照用）：木D仁厚 火A+F 土E 金C 水B */
   var w={'木':fig.p[3],'火':fig.p[0]+fig.p[5],'土':fig.p[4],'金':fig.p[2],'水':fig.p[1]};
   var best='木', bv=-1; for(var k in w){ if(w[k]>bv){ bv=w[k]; best=k; } } return best;
 }
@@ -2040,68 +1893,68 @@ var SHENG={'木':'火','火':'土','土':'金','金':'水','水':'木'};
 var KE={'木':'土','土':'水','水':'火','火':'金','金':'木'};
 function fateHtml(fig){
   var bi=birthInfo();
-  var html='<div class="fate"><h4>你的命盘小注</h4>';
+  var html='<div class="fate"><h4>你的人生轨迹图小注</h4>';
   if(!bi){
-    html+='<p class="dim-txt">这次你没有填写生辰。下次在欢迎页的「生辰小笺」里补上出生年月日（时辰、性别可选），这里会算出你的星座、属相、五行，并附一页紫微命盘小注，与你测出的历史人物对照来看。仅供娱乐参考。</p></div>';
+    html+='<p class="dim-txt">这次你没有填写你的小档案。下次在欢迎页的「你的小档案」里补上出生年月日（出生时段、性别可选），这里会算出你的性格标签，并附一页人生轨迹图小注，与你测出的历史人物对照来看。仅供娱乐参考。</p></div>';
     return html;
   }
-  html+='<div class="frow"><span class="fk">星座</span><span><b>'+bi.zodiac.n+'</b>（'+bi.zodiac.el+'）——'+bi.zodiac.trait+'</span></div>';
-  html+='<div class="frow"><span class="fk">属相</span><span><b>属'+bi.animal+'</b>（按农历年划分：你出生时是农历'+bi.lunar.year+'年'+(bi.lunar.leap?'闰':'')+bi.lunar.month+'月'+bi.lunar.day+'日；另有以立春为界的流派，生于立春前后者可能差一个属相）</span></div>';
-  html+='<div class="frow"><span class="fk">五行</span><span>出生年柱 <b>'+bi.pillar.gz+'</b>，纳音'+bi.pillar.nayin+'；主五行 <b>'+bi.pillar.el+'</b>（年干'+STEMS[bi.pillar.stem]+'属'+bi.pillar.el+'），年柱干支五行有 '+bi.present.join('、')+'，暂缺 <b>'+bi.missing.join('、')+'</b>（按年柱简算，娱乐参考）</span></div>';
+  html+='<div class="frow"><span class="fk">性格标签</span><span><b>'+bi.zodiac.n+'</b>（'+bi.zodiac.el+'）——'+bi.zodiac.trait+'</span></div>';
+  html+='<div class="frow"><span class="fk">性格标签</span><span><b>属'+bi.animal+'</b>（按农历年划分：你出生时是农历'+bi.lunar.year+'年'+(bi.lunar.leap?'闰':'')+bi.lunar.month+'月'+bi.lunar.day+'日；另有以立春为界的流派，生于立春前后者可能差一个性格标签）</span></div>';
+  html+='<div class="frow"><span class="fk">性格标签</span><span>出生年柱 <b>'+bi.pillar.gz+'</b>，出生音律'+bi.pillar.nayin+'；主性格标签 <b>'+bi.pillar.el+'</b>（年干'+STEMS[bi.pillar.stem]+'属'+bi.pillar.el+'），年柱干支性格标签有 '+bi.present.join('、')+'，暂缺 <b>'+bi.missing.join('、')+'</b>（按年柱简算，娱乐参考）</span></div>';
   /* 与历史人物的对照 */
   var fel=dimElementOf(fig);
   var myEl=bi.pillar.el, line='';
-  if(SHENG[myEl]===fel) line='你的主五行「'+myEl+'」生他的气场之「'+fel+'」——'+myEl+'生'+fel+'，是托举型的合：你这种人遇上'+fig.n+'式的活法，会越过越顺，像柴遇上火。';
-  else if(SHENG[fel]===myEl) line='他的气场之「'+fel+'」生你的主五行「'+myEl+'」——'+fel+'生'+myEl+'，是滋养型的合：'+fig.n+'走过的路，正好给你补课，他踩过的坑，你天生绕得开。';
+  if(SHENG[myEl]===fel) line='你的主性格标签「'+myEl+'」生他的气场之「'+fel+'」——'+myEl+'生'+fel+'，是托举型的合：你这种人遇上'+fig.n+'式的活法，会越过越顺，像柴遇上火。';
+  else if(SHENG[fel]===myEl) line='他的气场之「'+fel+'」生你的主性格标签「'+myEl+'」——'+fel+'生'+myEl+'，是滋养型的合：'+fig.n+'走过的路，正好给你补课，他踩过的坑，你天生绕得开。';
   else if(KE[myEl]===fel) line='你的「'+myEl+'」克他的「'+fel+'」——'+myEl+'克'+fel+'，有点小冲：你比他多一份克制与刹车，他当年栽的跟头，多半栽在收不住；你恰好是收得住的那种人。';
   else if(KE[fel]===myEl) line='他的「'+fel+'」克你的「'+myEl+'」——'+fel+'克'+myEl+'，是有摩擦的冲：他的活法对你来说太猛或太急，你学他的长处可以，照搬他的节奏会累。';
-  else line='你与他的主五行同为「'+myEl+'」，是「比和」：气场同频，难怪性格轨迹如此重合——他就是另一个时空里、用同一种元素活完一生的你。';
-  html+='<p><b>与'+fig.n+'的对照：</b>'+line+'再看星座与属相：'+bi.zodiac.n+'的「'+bi.zodiac.trait+'」，配上属'+bi.animal+'的底子，与'+fig.n+'的「'+fig.tag+'」'+(bi.zodiac.el.charAt(0)===fel||SHENG[bi.zodiac.el.charAt(0)]===fel?'颇为同频，合多于冲。':'路数不同，正好互补——合的是志气，冲的是节奏，取其长、避其锋，就是这份对照的用法。')+'</p>';
-  /* 紫微小注 */
+  else line='你与他的主性格标签同为「'+myEl+'」，是「比和」：气场同频，难怪性格轨迹如此重合——他就是另一个时空里、用同一种元素活完一生的你。';
+  html+='<p><b>与'+fig.n+'的对照：</b>'+line+'再看性格标签：'+bi.zodiac.n+'的「'+bi.zodiac.trait+'」，配上属'+bi.animal+'的底子，与'+fig.n+'的「'+fig.tag+'」'+(bi.zodiac.el.charAt(0)===fel||SHENG[bi.zodiac.el.charAt(0)]===fel?'颇为同频，合多于冲。':'路数不同，正好互补——合的是志气，冲的是节奏，取其长、避其锋，就是这份对照的用法。')+'</p>';
+  /* 人生轨迹图小注 */
   if(BIRTH.hour>=0){
     var zc=ziweiChart(bi);
     var ms=zc.mainStars(zc.mingPalace);
     var huaTxt=zc.sihua.map(function(sname,i){ var p=zc.palaceOfStar(sname); return '化'+['禄','权','科','忌'][i]+'在'+(p?p.name:'—')+'（'+sname+'）'; }).join('、');
-    html+='<div class="frow" style="margin-top:6px"><span class="fk">紫微</span><span>命宫在<b>'+BRANCHES[zc.ming]+'</b>，主星 <b>'+(ms.length?ms.join('、'):'空宫，借对宫星论')+'</b>；身宫在<b>'+BRANCHES[zc.shen]+'</b>；'+zc.nayin+'局（'+zc.ju+'局）。格局：<b>'+zc.pattern.n+'</b>。四化：'+huaTxt+'。</span></div>';
-    html+='<p>紫微对照：'+(ms.length?('你的命宫主星'+ms.join('、')+'，性子底色是——'+STAR_MEAN[ms[0]]):'命宫空宫的人，底色随环境与对宫而变，可塑性最强。')+'这与'+fig.n+'的「'+fig.tag+'」放在一起看：'+(ms.length&&fig.sk?('他一生的关键词是'+fig.tag+'，你的命盘关键词是「'+zc.pattern.n+'」——一个是他活出来的样子，一个是你命里带来的底子，合起来，就是这页史册最值得截图的一行。'):'')+'</p>';
+    html+='<div class="frow" style="margin-top:6px"><span class="fk">人生轨迹图</span><span>人生主宫在<b>'+BRANCHES[zc.ming]+'</b>，主星 <b>'+(ms.length?ms.join('、'):'空宫，借对宫星论')+'</b>；人生副宫在<b>'+BRANCHES[zc.shen]+'</b>；'+zc.nayin+'局（'+zc.ju+'局）。格局：<b>'+zc.pattern.n+'</b>。四象变化：'+huaTxt+'。</span></div>';
+    html+='<p>人生轨迹图对照：'+(ms.length?('你的人生主宫主星'+ms.join('、')+'，性子底色是——'+STAR_MEAN[ms[0]]):'人生主宫空宫的人，底色随环境与对宫而变，可塑性最强。')+'这与'+fig.n+'的「'+fig.tag+'」放在一起看：'+(ms.length&&fig.sk?('他一生的关键词是'+fig.tag+'，你的人生轨迹图关键词是「'+zc.pattern.n+'」——一个是他活出来的样子，一个是你性格里带来的底子，合起来，就是这页史册最值得截图的一行。'):'')+'</p>';
   } else {
-    html+='<div class="frow" style="margin-top:6px"><span class="fk">紫微</span><span>未填出生时辰，先看通用版：紫微斗数以农历生日与时辰定命宫，十四主星（紫微、天机、太阳、武曲、天同、廉贞、天府、太阴、贪狼、巨门、天相、天梁、七杀、破军）落入十二宫，再看四化与格局。填上时辰重测，下方会出现你的「紫微命盘详解」。</span></div>';
+    html+='<div class="frow" style="margin-top:6px"><span class="fk">人生轨迹图</span><span>未填出生时段，先看通用版：人生轨迹图算法以农历生日与出生时段定人生主宫，十四主位（人生轨迹图、天机、太阳、武曲、天同、廉贞、天府、太阴、贪狼、巨门、天相、天梁、七杀、破军）落入十二格，再看四象变化与格局。填上出生时段重测，下方会出现你的「人生轨迹图详解」。</span></div>';
   }
-  html+='<p class="dim-txt">以上命盘小注仅供娱乐参考，不改变 12 道题的主匹配结果；出生信息只在本页计算，不上传、不保存，也不是专业命理诊断。</p></div>';
+  html+='<p class="dim-txt">以上人生轨迹图小注仅供娱乐参考，不改变 12 道题的主匹配结果；出生信息只在本页计算，不上传、不保存，也不是专业诊断。</p></div>';
   return html;
 }
 function xiangNoteHtml(fig){
   if(!XIANG.palmOn && !XIANG.faceOn) return '';
-  var html='<div class="fate"><h4>相学小注</h4>';
+  var html='<div class="fate"><h4>性格小测</h4>';
   if(XIANG.palmOn){
     var parts=[];
     if(XIANG.palm.thumb) parts.push(PALM_READ.thumb[XIANG.palm.thumb].split('：')[0]+'那一型');
     if(XIANG.palm.finger) parts.push('指长显示'+(XIANG.palm.finger==='index'?'语言记忆见长、事业心强':XIANG.palm.finger==='ring'?'立体思维好、情绪稳':'正直诚实、重口碑'));
     if(XIANG.palm.palm) parts.push('掌型上'+(XIANG.palm.palm.indexOf('flesh')>0?'肉厚能聚':'露骨易耗，要靠习惯补'));
-    html+='<p><b>手相：</b>'+(parts.length?('你自测的手相是「'+parts.join('；')+'」。'):'你勾选了手相自测但还没答完三题，下方详解先看通论版。')+'对照'+fig.n+'：他的手若按相法看，多半是'+(fig.p[5]>=8?'拇指直、掌骨硬的一路——刚硬有原则，与他「'+fig.tag+'」的一生正对得上。':fig.p[1]>=8?'指节分明、食指见长的一路——脑子快、算得清，与他「'+fig.tag+'」的活法正对得上。':'掌肉厚实、拇指温润的一路——能聚能守，与他「'+fig.tag+'」的一生正对得上。')+'</p>';
+    html+='<p><b>手型性格：</b>'+(parts.length?('你自测的手型性格是「'+parts.join('；')+'」。'):'你勾选了手型性格小测但还没答完三题，下方详解先看通论版。')+'对照'+fig.n+'：他的手若按手型性格来看，多半是'+(fig.p[5]>=8?'拇指直、掌骨硬的一路——刚硬有原则，与他「'+fig.tag+'」的一生正对得上。':fig.p[1]>=8?'指节分明、食指见长的一路——脑子快、算得清，与他「'+fig.tag+'」的活法正对得上。':'掌肉厚实、拇指温润的一路——能聚能守，与他「'+fig.tag+'」的一生正对得上。')+'</p>';
   }
   if(XIANG.faceOn){
     var fp=[];
     if(XIANG.face.forehead) fp.push(XIANG.face.forehead==='full'?'上庭饱满、少年得荫':'上庭偏窄、靠自己起家');
     if(XIANG.face.nose) fp.push(XIANG.face.nose==='low'?'鼻梁稳健派，财靠积累':(XIANG.face.nose.indexOf('flesh')>0?'鼻高有肉、财运通情商高':'鼻高露骨、能力高而挑剔'));
     if(XIANG.face.browskin) fp.push({'wide':'眉距宽、心大少内耗','narrow':'眉距窄、心思细','thin':'皮肤薄、敏感是雷达','thick':'皮肤厚、抗压耐造'}[XIANG.face.browskin]);
-    html+='<p><b>面相：</b>'+(fp.length?('你自测的面相是「'+fp.join('；')+'」。'):'你勾选了面相自测但还没答完三题，下方详解先看通论版。')+'对照'+fig.n+'：史书里的他'+fig.era.split('·')[1]+'出身，面相的看点不在五官，在气色与骨相——'+(fig.p[2]>=8?'额头离宫必见开阔，主早年得势、名声先行。':fig.p[4]>=8?'下巴坎宫必见圆厚，主晚景安稳、根基在民间。':'鼻居中宫必见有势，主中年财运与自我都立得住。')+'</p>';
+    html+='<p><b>脸型性格：</b>'+(fp.length?('你自测的脸型性格是「'+fp.join('；')+'」。'):'你勾选了脸型性格小测但还没答完三题，下方详解先看通论版。')+'对照'+fig.n+'：史书里的他'+fig.era.split('·')[1]+'出身，脸型性格的看点不在五官，在气色与骨相——'+(fig.p[2]>=8?'额头必见开阔，主早年得势、名声先行。':fig.p[4]>=8?'下巴必见圆厚，主晚景安稳、根基在民间。':'鼻必见有势，主中年财运与自我都立得住。')+'</p>';
   }
-  html+='<p class="dim-txt">相由心生，相可变：以上仅供娱乐参考，不要主动给别人看相。</p></div>';
+  html+='<p class="dim-txt">相由心生，相可变：以上仅供娱乐参考，不要主动给别人测。</p></div>';
   return html;
 }
 function ziweiDetailHtml(fig){
   var bi=birthInfo(); if(!bi) return '';
   if(BIRTH.hour<0){
-    var starList=['紫微','天机','太阳','武曲','天同','廉贞','天府','太阴','贪狼','巨门','天相','天梁','七杀','破军'];
-    var body='<p>你这次没有填写出生时辰，紫微排盘缺了定命宫的最后一步，先给你一版<b>通用详解</b>：紫微斗数以农历出生年月日时安命宫、身宫，以命宫纳音定五行局，再起紫微、布十四主星与辅星，看生年四化落宫与三方格局。十四主星的脾气，先认个脸熟——</p>';
+    var starList=['人生轨迹图','天机','太阳','武曲','天同','廉贞','天府','太阴','贪狼','巨门','天相','天梁','七杀','破军'];
+    var body='<p>你这次没有填写出生时段，人生轨迹图缺了定人生主宫的最后一步，先给你一版<b>通用详解</b>：人生轨迹图算法以农历出生年月日时安人生主宫、人生副宫，以人生主宫出生音律定性格标签局，再起人生轨迹图、布十四主位与辅星，看生年四象变化落宫与三方格局。十四主位的脾气，先认个脸熟——</p>';
     starList.forEach(function(sn){ body+='<p><b>'+sn+'：</b>'+STAR_MEAN[sn]+'</p>'; });
-    body+='<p><b>格局通论：</b>常见格局如杀破狼（主变动开创）、机月同梁（主清贵专业）、紫府同宫（主稳重守成）、府相朝垣（主得人助）、石中隐玉（主大器晚成）等，都是看主星在命宫三方四正的组合。下次在欢迎页填上<b>出生时辰与性别</b>重测，这里会换成你的完整十二宫命盘详解。全部本地计算，不联网、不保存，仅供娱乐参考。</p>';
-    return '<details><summary><span class="sq">盘</span> 紫微命盘详解（通用版）<small>填时辰后出个人版</small></summary><div class="detail-body">'+body+'</div></details>';
+    body+='<p><b>格局通论：</b>常见格局如杀破狼（主变动开创）、机月同梁（主清贵专业）、紫府同宫（主稳重守成）、府相朝垣（主得人助）、石中隐玉（主大器晚成）等，都是看主星在人生主宫三方四正的组合。下次在欢迎页填上<b>出生时段与性别</b>重测，这里会换成你的完整十二格人生轨迹图详解。全部本地计算，不联网、不保存，仅供娱乐参考。</p>';
+    return '<details><summary><span class="sq">盘</span> 人生轨迹图详解（通用版）<small>填出生时段后出个人版</small></summary><div class="detail-body">'+body+'</div></details>';
   }
   var zc=ziweiChart(bi);
   var body='';
-  body+='<p>排盘依据：阳历 '+BIRTH.y+' 年 '+BIRTH.m+' 月 '+BIRTH.d+' 日 → 农历 '+bi.lunar.year+' 年 '+(bi.lunar.leap?'闰':'')+bi.lunar.month+' 月 '+bi.lunar.day+' 日，'+['子','丑','寅','卯','辰','巳','午','未','申','酉','戌','亥'][BIRTH.hour]+'时生'+(BIRTH.sex?('，'+(BIRTH.sex==='M'?'男':'女')+'命'):'（未填性别，大限顺逆从略）')+'。年干 '+STEMS[bi.pillar.stem]+'，命宫在 '+BRANCHES[zc.ming]+'（宫干 '+STEMS[zc.mingStem]+BRANCHES[zc.ming]+'），纳音'+zc.nayin+'，为 <b>'+['','','水二局','木三局','金四局','土五局','火六局'][zc.ju]+'</b>；身宫在 '+BRANCHES[zc.shen]+'。以下按宫位顺序逐宫看（★为命宫，◎为身宫所在）。</p>';
+  body+='<p>排盘依据：阳历 '+BIRTH.y+' 年 '+BIRTH.m+' 月 '+BIRTH.d+' 日 → 农历 '+bi.lunar.year+' 年 '+(bi.lunar.leap?'闰':'')+bi.lunar.month+' 月 '+bi.lunar.day+' 日，'+['子','丑','寅','卯','辰','巳','午','未','申','酉','戌','亥'][BIRTH.hour]+'时生'+(BIRTH.sex?('，'+(BIRTH.sex==='M'?'男':'女')+'命'):'（未填性别，十年段顺逆从略）')+'。年干 '+STEMS[bi.pillar.stem]+'，人生主宫在 '+BRANCHES[zc.ming]+'（宫干 '+STEMS[zc.mingStem]+BRANCHES[zc.ming]+'），出生音律'+zc.nayin+'，为 <b>'+['','','水二局','木三局','金四局','土五局','火六局'][zc.ju]+'</b>；人生副宫在 '+BRANCHES[zc.shen]+'。以下按宫位顺序逐宫看（★为人生主宫，◎为人生副宫所在）。</p>';
   body+='<div class="palace-grid">';
   zc.palaces.forEach(function(p){
     var mains=p.stars.filter(function(x){return !x.aux;});
@@ -2117,56 +1970,56 @@ function ziweiDetailHtml(fig){
     if(mains.length){
       txt+=mains.map(function(sn){ return '<b>'+sn+'</b>（'+(BRIGHT[sn]?BRIGHT[sn][p.branch]:'')+'）——'+STAR_MEAN[sn]; }).join('');
     } else {
-      txt+='此宫无十四主星坐守，力量借对宫星曜来看：性子偏随和、弹性大，这方面的际遇更多由环境与伙伴决定，属于「后天可塑」的一宫。';
+      txt+='此宫无十四主位坐守，力量借对宫星曜来看：性子偏随和、弹性大，这方面的际遇更多由环境与伙伴决定，属于「后天可塑」的一宫。';
     }
     if(auxNames.length) txt+='同宫辅星 '+auxNames.join('、')+'：'+(auxNames.indexOf('左辅')>=0||auxNames.indexOf('右弼')>=0?'辅弼同宫，主平辈与贵人助力，做事有人搭手；':'')+(auxNames.indexOf('文昌')>=0||auxNames.indexOf('文曲')>=0?'昌曲同宫，主文采、表达与考试文书之利；':'')+(auxNames.indexOf('禄存')>=0?'禄存坐守，主有实打实的进项与积累意识；':'')+(auxNames.indexOf('擎羊')>=0||auxNames.indexOf('陀罗')>=0?'羊陀同宫，主此事多磨、多竞争，宜慢工出细活；':'')+(auxNames.indexOf('天魁')>=0||auxNames.indexOf('天钺')>=0?'魁钺同宫，主长辈与机遇之荫，关键时刻常有人拉一把；':'')+(auxNames.indexOf('天马')>=0?'天马同宫，主此事宜动不宜静，出门、迁动反而得利；':'');
     var huaHere=p.stars.filter(function(x){return zc.huaOf[x.name];});
     if(huaHere.length) txt+=huaHere.map(function(x){ return '其中 <b>'+x.name+'化'+zc.huaOf[x.name]+'</b>：'+HUA_MEAN[zc.huaOf[x.name]]; }).join('');
-    if(p.isMing) txt+='此宫即命宫，是全盘之主：'+(BIRTH.sex==='F'?'女命看此宫，重心性与格局，不重所谓柔顺——主星的刚柔，就是你行事的底调。':BIRTH.sex==='M'?'男命看此宫，重担当与开创——主星的刚柔，就是你行事的底调。':'未填性别，此处作通用论：主星的刚柔，就是你行事的底调。');
-    if(p.isShen) txt+='身宫落在此宫：这是你中年后越投入越深、也越能安身立命的领域，人生的下半场重心在这里。';
+    if(p.isMing) txt+='此宫即人生主宫，是全盘之主：'+(BIRTH.sex==='F'?'女命看此宫，重心性与格局，不重所谓柔顺——主星的刚柔，就是你行事的底调。':BIRTH.sex==='M'?'男命看此宫，重担当与开创——主星的刚柔，就是你行事的底调。':'未填性别，此处作通用论：主星的刚柔，就是你行事的底调。');
+    if(p.isShen) txt+='人生副宫落在此宫：这是你中年后越投入越深、也越能安身立命的领域，人生的下半场重心在这里。';
     body+='<h5>'+p.name+' · '+STEMS[p.stem]+BRANCHES[p.branch]+'</h5><p>'+PALACE_TOPIC[p.name]+'</p><p>'+txt+'</p>';
   });
   var ms=zc.mainStars(zc.mingPalace);
-  body+='<h5>命宫主星详解</h5><p>'+(ms.length? ms.map(function(sn){ return '<b>'+sn+'坐命</b>（'+BRIGHT[sn][zc.ming]+'）：'+STAR_MEAN[sn]; }).join('') : '命宫无主星，借对宫主星合论：这类命式底色随境而变，早年多试错，中年后由身宫领域定型，是「选择大于出身」的盘。')+'命宫在'+BRANCHES[zc.ming]+'、身宫在'+BRANCHES[zc.shen]+'：命宫定先天脾气，身宫定后天落点——先天是起点，身宫才是你真正会活成的样子。</p>';
-  body+='<h5>四化详解（生年 '+STEMS[bi.pillar.stem]+' 干）</h5>';
+  body+='<h5>人生主宫主星详解</h5><p>'+(ms.length? ms.map(function(sn){ return '<b>'+sn+'坐命</b>（'+BRIGHT[sn][zc.ming]+'）：'+STAR_MEAN[sn]; }).join('') : '人生主宫无主星，借对宫主星合论：这类命式底色随境而变，早年多试错，中年后由人生副宫领域定型，是「选择大于出身」的盘。')+'人生主宫在'+BRANCHES[zc.ming]+'、人生副宫在'+BRANCHES[zc.shen]+'：人生主宫定先天脾气，人生副宫定后天落点——先天是起点，人生副宫才是你真正会活成的样子。</p>';
+  body+='<h5>四象变化详解（生年 '+STEMS[bi.pillar.stem]+' 干）</h5>';
   ['禄','权','科','忌'].forEach(function(h,i){
     var sn=zc.sihua[i], p=zc.palaceOfStar(sn);
     body+='<p><b>'+sn+'化'+h+'</b>，落 <b>'+(p?p.name:'—')+'</b>：'+HUA_MEAN[h]+(p?('具体到你：'+PALACE_TOPIC[p.name].split('，')[0]+'这条线，是化'+h+'发力的地方。'):'')+'</p>';
   });
   body+='<h5>格局详解</h5><p><b>'+zc.pattern.n+'</b>：'+zc.pattern.d+'</p>';
-  body+='<h5>大限走势</h5><p>'+zc.ju+' 岁起运'+(zc.forward===null?'（未填性别，顺逆两说并存，下按命盘宫序列示）':(zc.forward?'，顺行':'，逆行'))+'：'+zc.dx.join('；')+'。一句话：大限十年一转，前两个大限打底、第三个大限发力是常见节奏——你现在所处的这一限，宜把主星的长处用到十分，把化忌那一宫的功课提前修掉。</p>';
-  body+='<p class="dim-txt" style="color:var(--ink2)">本盘按紫微斗数标准算法本地排算（未做真太阳时校正），仅供娱乐参考，不是专业命理诊断；出生信息不联网、不保存。</p>';
-  return '<details><summary><span class="sq">盘</span> 紫微命盘详解<small>十二宫 · 四化 · 格局 · 大限</small></summary><div class="detail-body">'+body+'</div></details>';
+  body+='<h5>十年段走势</h5><p>'+zc.ju+' 岁起运'+(zc.forward===null?'（未填性别，顺逆两说并存，下按人生轨迹图宫序列示）':(zc.forward?'，顺行':'，逆行'))+'：'+zc.dx.join('；')+'。一句话：十年段十年一转，前两个十年段打底、第三个十年段发力是常见节奏——你现在所处的这一限，宜把主星的长处用到十分，把化忌那一宫的功课提前修掉。</p>';
+  body+='<p class="dim-txt" style="color:var(--ink2)">本盘按人生轨迹图算法本地排算，仅供娱乐参考，不是专业诊断；出生信息不联网、不保存。</p>';
+  return '<details><summary><span class="sq">盘</span> 人生轨迹图详解<small>十二格 · 四象变化 · 格局 · 十年段</small></summary><div class="detail-body">'+body+'</div></details>';
 }
 function xiangDetailHtml(fig){
   var showPalm=XIANG.palmOn, showFace=XIANG.faceOn;
   if(!showPalm && !showFace){
-    return '<details><summary><span class="sq">相</span> 相学详解<small>通用版 · 欢迎页勾选自测出个人版</small></summary><div class="detail-body">'
-      +'<p>你这次没有勾选手相 / 面相自测，先给你一版<b>通用详解</b>。下次在欢迎页「生辰小笺」下方勾选自测模块并答完 3 题，这里会按你的每一项选择逐项出个人解读。</p>'
+    return '<details><summary><span class="sq">相</span> 性格小测详解<small>通用版 · 欢迎页勾选自测出个人版</small></summary><div class="detail-body">'
+      +'<p>你这次没有勾选手型性格 / 脸型性格小测，先给你一版<b>通用详解</b>。下次在欢迎页「你的小档案」下方勾选自测模块并答完 3 题，这里会按你的每一项选择逐项出个人解读。</p>'
       +XIANG_GENERAL_PALM+XIANG_GENERAL_FACE
-      +'<p><b>与'+fig.n+'的对照（通用）：</b>史书里的'+fig.n+'，若按相法看，骨相应验在「'+fig.tag+'」四个字上——相是心的影子，他的心走了一生的路，才长成后人眼里的那副模样。你的相还在长：相由心生，相可变，仅供娱乐参考。</p></div></details>';
+      +'<p><b>与'+fig.n+'的对照（通用）：</b>史书里的'+fig.n+'，若按脸型性格来看，骨相应验在「'+fig.tag+'」四个字上——相是心的影子，他的心走了一生的路，才长成后人眼里的那副模样。你的相还在长：相由心生，相可变，仅供娱乐参考。</p></div></details>';
   }
   var body='';
   if(showPalm){
-    body+='<h5>手相详解 · 你的自测逐项</h5>';
+    body+='<h5>手型性格详解 · 你的自测逐项</h5>';
     if(XIANG.palm.thumb) body+='<p><b>拇指：</b>'+PALM_READ.thumb[XIANG.palm.thumb]+'</p>'; else body+='<p><b>拇指：</b>此题未答。拇指主意志与祖荫：直者刚硬有原则，后弯者随和少原则——下次答完，这里会换成你的个人版。</p>';
     if(XIANG.palm.finger) body+='<p><b>指长：</b>'+PALM_READ.finger[XIANG.palm.finger]+'</p>'; else body+='<p><b>指长：</b>此题未答。食指主野心与语言记忆，无名指主协调与立体思维，一样长主正直诚实。</p>';
     if(XIANG.palm.palm) body+='<p><b>拇指与掌肉：</b>'+PALM_READ.palm[XIANG.palm.palm]+'</p>'; else body+='<p><b>拇指与掌肉：</b>此题未答。拇指长主得祖荫、聪明、事业旺；肉为财、露骨漏财，掌相讲究阴阳平衡。</p>';
     body+=XIANG_GENERAL_PALM;
   }
   if(showFace){
-    body+='<h5>面相详解 · 你的自测逐项</h5>';
+    body+='<h5>脸型性格详解 · 你的自测逐项</h5>';
     if(XIANG.face.forehead) body+='<p><b>额头（上庭）：</b>'+FACE_READ.forehead[XIANG.face.forehead]+'</p>'; else body+='<p><b>额头（上庭）：</b>此题未答。上庭管少年运与祖荫：饱满者得荫、窄小者靠自己。</p>';
     if(XIANG.face.nose) body+='<p><b>鼻（中宫）：</b>'+FACE_READ.nose[XIANG.face.nose]+'</p>'; else body+='<p><b>鼻（中宫）：</b>此题未答。鼻居中属土主财：高有肉者财运通，露骨者挑剔，鼻根心肺、鼻梁肝胆、鼻头脾胃。</p>';
     if(XIANG.face.browskin) body+='<p><b>眉距与皮肤：</b>'+FACE_READ.browskin[XIANG.face.browskin]+'</p>'; else body+='<p><b>眉距与皮肤：</b>此题未答。眉宽心大少生气；皮肤薄者敏感、担不住福，要养。</p>';
     body+=XIANG_GENERAL_FACE;
   }
   body+='<p><b>与'+fig.n+'的对照：</b>把你的自测结果与'+fig.n+'的「'+fig.tag+'」放在一起看——'+(fig.p[3]>=8?'他的相重在一个「厚」字：掌厚、情厚、担得住人。你的相里若也有厚处，那是你们最像的地方；若偏薄偏露，正是他用一生提醒你的功课：补肉、养气、守财。':fig.p[5]>=8?'他的相重在一个「直」字：拇指直、眉骨硬、认定的事不弯。你的自测若也有直处，那是同频；若偏柔，学他把直用在大事上，小事继续柔。':'他的相重在一个「清」字：气色清、眼神定、心里有主意。你的自测对照着看：清不清不在五官，在眼神与气色——那是你每天都能养的部分。')+'</p>';
-  body+='<p>相由心生，相可变。以上为相学整理，仅供娱乐参考；请不要主动给别人看相。</p>';
-  return '<details><summary><span class="sq">相</span> 相学详解<small>个人版 · 按你的自测逐项解读</small></summary><div class="detail-body">'+body+'</div></details>';
+  body+='<p>相由心生，相可变。以上为性格小测整理，仅供娱乐参考；请不要主动给别人测。</p>';
+  return '<details><summary><span class="sq">相</span> 性格小测详解<small>个人版 · 按你的自测逐项解读</small></summary><div class="detail-body">'+body+'</div></details>';
 }
 
-/* 包裹原 showResult：主匹配逻辑不变，结果生成后追加命盘/相学栏与详解区。附加栏是锦上添花，生成失败时主结果照常显示，故整段包 try/catch */
+/* 包裹原 showResult：主匹配逻辑不变，结果生成后追加人生轨迹图/性格小测栏与详解区。附加栏是锦上添花，生成失败时主结果照常显示，故整段包 try/catch */
 try{
   var __origShowResult=showResult;
   showResult=function(){
